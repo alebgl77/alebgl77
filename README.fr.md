@@ -33,12 +33,14 @@ J’accompagne les équipes de l’architecture à la mise en production de syst
 
 ## Contributions amont
 
-- **[AgentShield #123](https://github.com/affaan-m/agentshield/pull/123) — fusionnée :** découverte et classification des fichiers `.mcp.json` à la racine, avec tests de non-régression de sécurité.
-- **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046) — documentation fusionnée :** chemins portables des sources d’agents et parité des consignes `CLAUDE.md`/`AGENTS.md`.
+- **[OpenTelemetry semantic-conventions-conformance #504](https://github.com/open-telemetry/semantic-conventions-conformance/pull/504), fusionnée :** le mock OpenAI renvoie désormais `in_progress` au premier fetch d’une réponse en arrière-plan, ce qui permet au scénario de référence de vérifier que les spans `fetch_response` n’enregistrent l’usage que lorsque la réponse le contient.
+- **Grafana plugin-tools, fusionnées :** [scaffold Node 24](https://github.com/grafana/plugin-tools/pull/2830) et [guide de commits signés](https://github.com/grafana/plugin-tools/pull/2841).
+- **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046), documentation fusionnée :** chemins portables des sources d’agents et parité des consignes `CLAUDE.md`/`AGENTS.md`.
+- **[AgentShield #123](https://github.com/affaan-m/agentshield/pull/123), fusionnée :** découverte et classification des fichiers `.mcp.json` à la racine, avec tests de non-régression de sécurité.
+- **[OpenWiki #818](https://github.com/langchain-ai/openwiki/pull/818), fusionnée :** Mistral comme fournisseur de modèles.
 - **[Claude SEO #285](https://github.com/AgriciDaniel/claude-seo/pull/285) :** corrections de détection JSON-LD, [reprises dans v2.3.0 avec attribution](https://github.com/AgriciDaniel/claude-seo/pull/285#issuecomment-5623681972).
-- **Grafana plugin-tools — fusionnées :** [guide de commits signés](https://github.com/grafana/plugin-tools/pull/2841) et [scaffold Node 24](https://github.com/grafana/plugin-tools/pull/2830).
 
-Propositions en cours : [OpenTelemetry GenAI #516](https://github.com/open-telemetry/semantic-conventions-genai/pull/516), en revue ; [OpenWiki #818](https://github.com/langchain-ai/openwiki/pull/818), **brouillon**, en attente de validation avec un fournisseur réel.
+En cours : [OpenTelemetry GenAI #516](https://github.com/open-telemetry/semantic-conventions-genai/pull/516), usage des tokens sur les spans `fetch_response`, approuvée par un reviewer et en revue par les mainteneurs ; [vLLM #69268](https://github.com/vllm-project/vllm/pull/69268), balises de raisonnement littérales préservées une fois la réponse Ripple commencée, en attente de revue.
 
 ## Travailler ensemble
 
@@ -50,4 +52,4 @@ Je travaille sur les exigences de preuve de l’EU AI Act, d’ISO/IEC 42001 et 
 
 Paris, France · Français, anglais et espagnol · [Contact](https://beguel.com/)
 
-<sub>Statut des projets et contributions revu le 22 octobre 2026. Les versions publiées et le source de développement sont distingués ci-dessus.</sub>
+<sub>Statut des projets et contributions revu le 24 novembre 2026. Les versions publiées et le source de développement sont distingués ci-dessus.</sub>
