@@ -33,12 +33,14 @@ Acompaño a los equipos desde la arquitectura hasta la puesta en producción de 
 
 ## Contribuciones a otros proyectos
 
-- **[AgentShield #123](https://github.com/affaan-m/agentshield/pull/123) — integrada:** descubrimiento y clasificación de `.mcp.json` en la raíz, con pruebas de regresión de seguridad.
-- **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046) — documentación integrada:** rutas portables de fuentes de agentes y coherencia entre las instrucciones de `CLAUDE.md` y `AGENTS.md`.
+- **[OpenTelemetry semantic-conventions-conformance #504](https://github.com/open-telemetry/semantic-conventions-conformance/pull/504), integrada:** el mock de OpenAI devuelve ahora `in_progress` en la primera consulta de una respuesta en segundo plano, lo que permite al escenario de referencia comprobar que los spans `fetch_response` solo registran el uso cuando la respuesta lo incluye.
+- **Grafana plugin-tools, integradas:** [scaffold de Node 24](https://github.com/grafana/plugin-tools/pull/2830) y [guía de commits firmados](https://github.com/grafana/plugin-tools/pull/2841).
+- **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046), documentación integrada:** rutas portables de fuentes de agentes y coherencia entre las instrucciones de `CLAUDE.md` y `AGENTS.md`.
+- **[AgentShield #123](https://github.com/affaan-m/agentshield/pull/123), integrada:** descubrimiento y clasificación de `.mcp.json` en la raíz, con pruebas de regresión de seguridad.
+- **[OpenWiki #818](https://github.com/langchain-ai/openwiki/pull/818), integrada:** Mistral como proveedor de modelos.
 - **[Claude SEO #285](https://github.com/AgriciDaniel/claude-seo/pull/285):** correcciones de detección de JSON-LD, [incorporadas en v2.3.0 con atribución](https://github.com/AgriciDaniel/claude-seo/pull/285#issuecomment-5623681972).
-- **Grafana plugin-tools — integradas:** [guía de commits firmados](https://github.com/grafana/plugin-tools/pull/2841) y [scaffold de Node 24](https://github.com/grafana/plugin-tools/pull/2830).
 
-Propuestas en curso: [OpenTelemetry GenAI #516](https://github.com/open-telemetry/semantic-conventions-genai/pull/516), en revisión; [OpenWiki #818](https://github.com/langchain-ai/openwiki/pull/818), **borrador**, pendiente de validación con un proveedor real.
+En curso: [OpenTelemetry GenAI #516](https://github.com/open-telemetry/semantic-conventions-genai/pull/516), uso de tokens en los spans `fetch_response`, aprobada por un revisor y en revisión por los mantenedores; [vLLM #69268](https://github.com/vllm-project/vllm/pull/69268), etiquetas de razonamiento literales conservadas una vez iniciada la respuesta de Ripple, pendiente de revisión.
 
 ## Trabajar conmigo
 
@@ -50,4 +52,4 @@ Trabajo con los requisitos de evidencia del EU AI Act, ISO/IEC 42001 y NIST AI R
 
 París, Francia · Francés, inglés y español · [Contacto](https://beguel.com/)
 
-<sub>Estado de proyectos y contribuciones revisado el 22 de octubre de 2026. Arriba se distinguen las versiones publicadas del código en desarrollo.</sub>
+<sub>Estado de proyectos y contribuciones revisado el 24 de noviembre de 2026. Arriba se distinguen las versiones publicadas del código en desarrollo.</sub>
