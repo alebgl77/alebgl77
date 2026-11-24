@@ -33,12 +33,14 @@ I help teams take GenAI from architecture to production, with measurable quality
 
 ## Upstream contributions
 
-- **[AgentShield #123](https://github.com/affaan-m/agentshield/pull/123) — merged:** root `.mcp.json` discovery/classification and security regression coverage.
-- **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046) — merged documentation:** portable agent-source paths and `CLAUDE.md`/`AGENTS.md` guidance parity.
+- **[OpenTelemetry semantic-conventions-conformance #504](https://github.com/open-telemetry/semantic-conventions-conformance/pull/504), merged:** the OpenAI mock now reports background responses as `in_progress` on the first fetch, so the reference scenario can check that `fetch_response` spans record usage only when the response carries it.
+- **Grafana plugin-tools, merged:** [Node 24 scaffold](https://github.com/grafana/plugin-tools/pull/2830) and [signed-commit guidance](https://github.com/grafana/plugin-tools/pull/2841).
+- **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046), merged documentation:** portable agent-source paths and `CLAUDE.md`/`AGENTS.md` guidance parity.
+- **[AgentShield #123](https://github.com/affaan-m/agentshield/pull/123), merged:** root `.mcp.json` discovery/classification and security regression coverage.
+- **[OpenWiki #818](https://github.com/langchain-ai/openwiki/pull/818), merged:** Mistral as a model provider.
 - **[Claude SEO #285](https://github.com/AgriciDaniel/claude-seo/pull/285):** JSON-LD detection fixes, [cherry-picked into v2.3.0 with attribution](https://github.com/AgriciDaniel/claude-seo/pull/285#issuecomment-5623681972).
-- **Grafana plugin-tools — merged:** [signed-commit guidance](https://github.com/grafana/plugin-tools/pull/2841) and [Node 24 scaffold](https://github.com/grafana/plugin-tools/pull/2830).
 
-Ongoing proposals: [OpenTelemetry GenAI #516](https://github.com/open-telemetry/semantic-conventions-genai/pull/516), under review; [OpenWiki #818](https://github.com/langchain-ai/openwiki/pull/818), **draft**, awaiting live-provider validation.
+Open: [OpenTelemetry GenAI #516](https://github.com/open-telemetry/semantic-conventions-genai/pull/516), token usage on `fetch_response` spans, approved by one reviewer and under maintainer review; [vLLM #69268](https://github.com/vllm-project/vllm/pull/69268), literal reasoning tags preserved once a Ripple answer has started, awaiting review.
 
 ## Work with me
 
@@ -50,4 +52,4 @@ I work with EU AI Act, ISO/IEC 42001 and NIST AI RMF evidence requirements. My w
 
 Paris, France · French, English and Spanish · [Contact](https://beguel.com/)
 
-<sub>Project and contribution status reviewed 22 October 2026. Releases and development source are distinguished above.</sub>
+<sub>Project and contribution status reviewed 24 November 2026. Releases and development source are distinguished above.</sub>
