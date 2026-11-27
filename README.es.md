@@ -12,7 +12,7 @@ Acompaño a los equipos desde la arquitectura hasta la puesta en producción de 
 
 | Proyecto | Objetivo | Disponibilidad |
 | --- | --- | --- |
-| **[Grafana LLMOps Forge](https://github.com/alebgl77/grafana-llmops-forge)** | Descubrir la telemetría existente y generar dashboards de Grafana para costes LLM, agentes, calidad y gobernanza. Comprobaciones automáticas de consultas y despliegues; revisión visual separada. | **[v2.0.4](https://github.com/alebgl77/grafana-llmops-forge/releases/tag/v2.0.4)** |
+| **[Grafana LLMOps Forge](https://github.com/alebgl77/grafana-llmops-forge)** | Descubrir la telemetría existente y generar dashboards de Grafana para costes LLM, agentes, calidad y gobernanza. Comprobaciones automáticas de consultas y despliegues; revisión visual separada. | **[v2.0.5](https://github.com/alebgl77/grafana-llmops-forge/releases/tag/v2.0.5)** |
 | **[OpenShadow AI](https://github.com/alebgl77/open-shadow-ai)** | Correlacionar señales de red, equipos e identidad para descubrir Shadow AI con alojamiento propio. Cada hallazgo distingue presencia de uso observado. | **[v0.3.0 preview](https://github.com/alebgl77/open-shadow-ai/releases/tag/v0.3.0)**; pilotos controlados |
 | **[FTP Deploy MCP](https://github.com/alebgl77/ftp-deploy-mcp)** | Desplegar por FTP/FTPS/SFTP con confinamiento de rutas y fijación de clave del servidor. Confirmación, promoción por etapas y rollback pertenecen al flujo duradero opcional (`stateDir`). | **[v0.3.2](https://github.com/alebgl77/ftp-deploy-mcp/releases/tag/v0.3.2)**; npm + registro MCP |
 | **[OpenSpanGuard](https://github.com/alebgl77/openspanguard)** | Enriquecer spans de generación OTLP/HTTP JSON con señales de evaluación y cobertura, preservando la identidad de las trazas y las marcas de tiempo. | **Developer preview**; código fuente + demo sin conexión |
@@ -40,7 +40,7 @@ Acompaño a los equipos desde la arquitectura hasta la puesta en producción de 
 - **[OpenWiki #818](https://github.com/langchain-ai/openwiki/pull/818), integrada:** Mistral como proveedor de modelos.
 - **[Claude SEO #285](https://github.com/AgriciDaniel/claude-seo/pull/285):** correcciones de detección de JSON-LD, [incorporadas en v2.3.0 con atribución](https://github.com/AgriciDaniel/claude-seo/pull/285#issuecomment-5623681972).
 
-En curso: [OpenTelemetry GenAI #516](https://github.com/open-telemetry/semantic-conventions-genai/pull/516), uso de tokens en los spans `fetch_response`, aprobada por un revisor y en revisión por los mantenedores; [vLLM #69268](https://github.com/vllm-project/vllm/pull/69268), etiquetas de razonamiento literales conservadas una vez iniciada la respuesta de Ripple, pendiente de revisión.
+En curso: [OpenTelemetry GenAI #516](https://github.com/open-telemetry/semantic-conventions-genai/pull/516), uso de tokens en los spans `fetch_response`, aprobada por dos miembros de OpenTelemetry, pendiente de la aprobación de los mantenedores; [vLLM #69268](https://github.com/vllm-project/vllm/pull/69268), etiquetas de razonamiento literales conservadas una vez iniciada la respuesta de Ripple, pendiente de revisión.
 
 ## Trabajar conmigo
 
@@ -52,4 +52,4 @@ Trabajo con los requisitos de evidencia del EU AI Act, ISO/IEC 42001 y NIST AI R
 
 París, Francia · Francés, inglés y español · [Contacto](https://beguel.com/)
 
-<sub>Estado de proyectos y contribuciones revisado el 24 de noviembre de 2026. Arriba se distinguen las versiones publicadas del código en desarrollo.</sub>
+<sub>Estado de proyectos y contribuciones revisado el 27 de noviembre de 2026. Arriba se distinguen las versiones publicadas del código en desarrollo.</sub>

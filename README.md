@@ -12,7 +12,7 @@ I help teams take GenAI from architecture to production, with measurable quality
 
 | Project | Purpose | Availability |
 | --- | --- | --- |
-| **[Grafana LLMOps Forge](https://github.com/alebgl77/grafana-llmops-forge)** | Discover existing telemetry and generate Grafana dashboards for LLM costs, agents, quality and governance. Automated query/deployment checks; separate visual review. | **[v2.0.4](https://github.com/alebgl77/grafana-llmops-forge/releases/tag/v2.0.4)** |
+| **[Grafana LLMOps Forge](https://github.com/alebgl77/grafana-llmops-forge)** | Discover existing telemetry and generate Grafana dashboards for LLM costs, agents, quality and governance. Automated query/deployment checks; separate visual review. | **[v2.0.5](https://github.com/alebgl77/grafana-llmops-forge/releases/tag/v2.0.5)** |
 | **[OpenShadow AI](https://github.com/alebgl77/open-shadow-ai)** | Correlate network, endpoint and identity signals for self-hosted Shadow AI discovery. Each finding distinguishes presence from observed usage. | **[v0.3.0 preview](https://github.com/alebgl77/open-shadow-ai/releases/tag/v0.3.0)**; controlled pilots |
 | **[FTP Deploy MCP](https://github.com/alebgl77/ftp-deploy-mcp)** | FTP/FTPS/SFTP deployment with root confinement and host-key pinning. Confirmation, staged promotion and rollback belong to the optional durable workflow (`stateDir`). | **[v0.3.2](https://github.com/alebgl77/ftp-deploy-mcp/releases/tag/v0.3.2)**; npm + MCP Registry |
 | **[OpenSpanGuard](https://github.com/alebgl77/openspanguard)** | Enrich OTLP/HTTP JSON generation spans with evaluation signals and coverage, preserving trace identity and timestamps. | **Developer preview**; source + offline demo |
@@ -40,7 +40,7 @@ I help teams take GenAI from architecture to production, with measurable quality
 - **[OpenWiki #818](https://github.com/langchain-ai/openwiki/pull/818), merged:** Mistral as a model provider.
 - **[Claude SEO #285](https://github.com/AgriciDaniel/claude-seo/pull/285):** JSON-LD detection fixes, [cherry-picked into v2.3.0 with attribution](https://github.com/AgriciDaniel/claude-seo/pull/285#issuecomment-5623681972).
 
-Open: [OpenTelemetry GenAI #516](https://github.com/open-telemetry/semantic-conventions-genai/pull/516), token usage on `fetch_response` spans, approved by one reviewer and under maintainer review; [vLLM #69268](https://github.com/vllm-project/vllm/pull/69268), literal reasoning tags preserved once a Ripple answer has started, awaiting review.
+Open: [OpenTelemetry GenAI #516](https://github.com/open-telemetry/semantic-conventions-genai/pull/516), token usage on `fetch_response` spans, approved by two OpenTelemetry members, awaiting maintainer approval; [vLLM #69268](https://github.com/vllm-project/vllm/pull/69268), literal reasoning tags preserved once a Ripple answer has started, awaiting review.
 
 ## Work with me
 
@@ -52,4 +52,4 @@ I work with EU AI Act, ISO/IEC 42001 and NIST AI RMF evidence requirements. My w
 
 Paris, France · French, English and Spanish · [Contact](https://beguel.com/)
 
-<sub>Project and contribution status reviewed 24 November 2026. Releases and development source are distinguished above.</sub>
+<sub>Project and contribution status reviewed 27 November 2026. Releases and development source are distinguished above.</sub>
