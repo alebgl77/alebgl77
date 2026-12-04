@@ -8,6 +8,8 @@ Acompaño a los equipos desde la arquitectura hasta la puesta en producción de 
 
 [Web](https://beguel.com/) · [LinkedIn](https://www.linkedin.com/in/beguel/) · [Malt](https://www.malt.fr/profile/alexandrebeguel) · [Portfolio técnico](https://alebgl77.github.io/es/)
 
+**[Estudio VerifyLoop](https://github.com/alebgl77/VerifyLoop/tree/main/study)** · Tres agentes resolvieron los mismos seis ejercicios al primer intento. Después introdujimos 18 fallos. Las pruebas rápidas no detectaron ninguno. La batería completa los detectó todos. [Explora los seis ejemplos](https://alebgl77.github.io/VerifyLoop/).
+
 ## Proyectos seleccionados
 
 | Proyecto | Objetivo | Disponibilidad |
