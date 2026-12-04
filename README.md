@@ -8,6 +8,8 @@ I help teams take GenAI from architecture to production, with measurable quality
 
 [Website](https://beguel.com/) · [LinkedIn](https://www.linkedin.com/in/beguel/) · [Malt](https://www.malt.fr/profile/alexandrebeguel) · [Technical portfolio](https://alebgl77.github.io/)
 
+**[VerifyLoop study](https://github.com/alebgl77/VerifyLoop/tree/main/study)** · Three coding agents each solved the same six tasks on the first try. We then seeded 18 regressions. Smoke tests missed all 18. The full suite caught every one. [Explore the six failure cases](https://alebgl77.github.io/VerifyLoop/).
+
 ## Selected projects
 
 | Project | Purpose | Availability |
