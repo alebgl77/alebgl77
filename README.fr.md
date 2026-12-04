@@ -8,6 +8,8 @@ J’accompagne les équipes de l’architecture à la mise en production de syst
 
 [Site](https://beguel.com/) · [LinkedIn](https://www.linkedin.com/in/beguel/) · [Malt](https://www.malt.fr/profile/alexandrebeguel) · [Portfolio technique](https://alebgl77.github.io/fr/)
 
+**[Étude VerifyLoop](https://github.com/alebgl77/VerifyLoop/tree/main/study)** · Trois agents ont chacun résolu les six mêmes exercices du premier coup. Nous avons ensuite introduit 18 régressions. Les tests rapides les ont toutes manquées. La suite complète les a toutes détectées. [Explorer les six exemples](https://alebgl77.github.io/VerifyLoop/).
+
 ## Projets sélectionnés
 
 | Projet | Objectif | Disponibilité |
