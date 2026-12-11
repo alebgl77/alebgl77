@@ -4,7 +4,7 @@
 
 I help teams take GenAI from architecture to production, with measurable quality, cost and governance. Based in Paris, I am the founder of Digitalizor and an external Chief AI Officer (CAIO), with 20 years of experience across IT, data and AI.
 
-**My focus:** observable AI systems, evidence-based governance and controlled agent workflows.
+**[An internal AI assistant in production in about two months](case-studies/document-assistant.md)** · I worked with IT to deploy a document assistant that respects SharePoint permissions and tracks token usage by model.
 
 [Website](https://beguel.com/) · [LinkedIn](https://www.linkedin.com/in/beguel/) · [Malt](https://www.malt.fr/profile/alexandrebeguel) · [Technical portfolio](https://alebgl77.github.io/)
 

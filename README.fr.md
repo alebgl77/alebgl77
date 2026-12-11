@@ -4,7 +4,7 @@
 
 J’accompagne les équipes de l’architecture à la mise en production de systèmes d’IA générative, avec une qualité, des coûts et une gouvernance mesurables. Basé à Paris, je suis fondateur de Digitalizor et Chief AI Officer (CAIO) externalisé, avec 20 ans d’expérience dans l’IT, la data et l’IA.
 
-**Mes axes :** systèmes d’IA observables, gouvernance fondée sur des preuves et workflows d’agents maîtrisés.
+**[Un assistant IA en production en deux mois environ](case-studies/assistant-documentaire.fr.md)** · Avec la DSI, j’ai déployé un assistant documentaire qui respecte les droits SharePoint, avec un suivi de la consommation de tokens par modèle.
 
 [Site](https://beguel.com/) · [LinkedIn](https://www.linkedin.com/in/beguel/) · [Malt](https://www.malt.fr/profile/alexandrebeguel) · [Portfolio technique](https://alebgl77.github.io/fr/)
 

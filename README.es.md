@@ -4,7 +4,7 @@
 
 Acompaño a los equipos desde la arquitectura hasta la puesta en producción de sistemas de IA generativa, con calidad, costes y gobernanza medibles. Vivo en París, soy fundador de Digitalizor y Chief AI Officer (CAIO) externo, con 20 años de experiencia en TI, datos e IA.
 
-**Mis ejes:** sistemas de IA observables, gobernanza basada en evidencias y flujos de agentes controlados.
+**[Un asistente de IA en producción en unos dos meses](case-studies/asistente-documental.es.md)** · Junto con TI, desplegué un asistente documental que respeta los permisos de SharePoint y permite medir el consumo de tokens por modelo.
 
 [Web](https://beguel.com/) · [LinkedIn](https://www.linkedin.com/in/beguel/) · [Malt](https://www.malt.fr/profile/alexandrebeguel) · [Portfolio técnico](https://alebgl77.github.io/es/)
 
