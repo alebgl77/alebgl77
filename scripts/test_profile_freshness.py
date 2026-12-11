@@ -1,0 +1,60 @@
+import unittest
+from unittest.mock import patch
+from urllib.error import HTTPError
+
+import profile_freshness as p
+
+
+class FreshnessTests(unittest.TestCase):
+    def test_study_link_in_each_language(self):
+        for name, lang in p.LOCALES.items():
+            source = f"[Study]({p.USER}VerifyLoop/tree/main/study)"
+            valid = list(p.check_document(name, source, lang))
+            self.assertFalse(any("VerifyLoop/tree/main/study" in e for e in valid))
+            broken = source.replace("VerifyLoop/tree/main/study", "wrong")
+            self.assertTrue(any("study" in problem for problem in p.check_document(name, broken, lang)))
+
+    def test_wrong_version_and_status_section(self):
+        tag = p.RELEASES["grafana-llmops-forge"][0]
+        bad = f"[Forge]({p.USER}grafana-llmops-forge) [v99.99.99]({p.USER}grafana-llmops-forge/releases/tag/{tag})"
+        errors = list(p.check_document("README.md", bad, ""))
+        self.assertTrue(any("grafana-llmops-forge" in e for e in errors))
+        self.assertTrue(any("heading" in e for e in errors))
+
+    def test_portfolio_version_is_scoped_to_its_card(self):
+        html = f'<h4><a href="{p.USER}open-shadow-ai">Shadow</a></h4><p>Text.</p><p>0.3.0</p>'
+        def wrong(s):
+            return any("displayed version for open-shadow-ai" in err
+                       for err in p.check_document(p.SITE, s, ""))
+        self.assertFalse(wrong(html))
+        self.assertTrue(wrong(html.replace("0.3.0", "0.3.1") + "<h4>Other</h4>0.3.0"))
+
+    @patch.dict(p.PULLS, {"a/b/pull/42": "open"}, clear=True)
+    @patch.dict(p.RELEASES, {"test": ("v1", True)}, clear=True)
+    def test_merged_and_promoted_prerelease(self):
+        def fake(url):
+            if "/pulls/" in url:
+                return {"merged_at": "today", "state": "closed"}
+            return [{"draft": True}, {"draft": False, "tag_name": "v1", "prerelease": False}]
+        errors = list(p.remote_checks(fake))
+        self.assertEqual(len(errors), 2)
+        self.assertIn("merged", errors[0])
+        self.assertIn("prerelease", errors[1])
+
+    @patch("profile_freshness.time.sleep")
+    @patch("profile_freshness.urlopen")
+    def test_rate_limit_has_a_bounded_retry(self, get, sleep):
+        get.side_effect = HTTPError(p.API, 429, "retry", {"Retry-After": "3"}, None)
+        with self.assertRaisesRegex(p.Unavailable, "429"):
+            p.fetch(p.API)
+        self.assertEqual(get.call_count, 3)
+        self.assertEqual(sleep.call_count, 2)
+
+    @patch.dict("os.environ", {"GH_TOKEN": "fixture"})
+    @patch("profile_freshness.urlopen")
+    def test_forbidden_is_inconclusive_and_pages_never_get_the_token(self, get):
+        get.side_effect = HTTPError(p.SITE, 403, "quota", {"X-RateLimit-Remaining": "0"}, None)
+        with self.assertRaisesRegex(p.Unavailable, "403"):
+            p.fetch(p.SITE)
+        self.assertEqual(get.call_count, 1)
+        self.assertNotIn("Authorization", get.call_args.args[0].headers)
