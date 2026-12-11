@@ -8,12 +8,19 @@ J’accompagne les équipes de l’architecture à la mise en production de syst
 
 [Site](https://beguel.com/) · [LinkedIn](https://www.linkedin.com/in/beguel/) · [Malt](https://www.malt.fr/profile/alexandrebeguel) · [Portfolio technique](https://alebgl77.github.io/fr/)
 
-**[Étude VerifyLoop](https://github.com/alebgl77/VerifyLoop/tree/main/study)** · Trois agents ont chacun résolu les six mêmes exercices du premier coup. Nous avons ensuite introduit 18 régressions. Les tests rapides les ont toutes manquées. La suite complète les a toutes détectées. [Explorer les six exemples](https://alebgl77.github.io/VerifyLoop/).
+## Contributions fusionnées
+
+- **[OpenTelemetry GenAI #516](https://github.com/open-telemetry/semantic-conventions-genai/pull/516)** · J’ai précisé comment enregistrer les tokens de la génération initiale dans les spans `fetch_response` sans les compter deux fois dans les métriques.
+- **Grafana plugin-tools [#2830](https://github.com/grafana/plugin-tools/pull/2830) · [#2841](https://github.com/grafana/plugin-tools/pull/2841)** · J’ai défini Node.js 24 par défaut pour les nouveaux plugins et documenté la signature des commits.
+- **[LangChain OpenWiki #818](https://github.com/langchain-ai/openwiki/pull/818)** · J’ai ajouté Mistral comme fournisseur de modèles.
+- **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046)** · J’ai documenté des chemins portables pour les sources des agents et harmonisé les consignes de `CLAUDE.md` et `AGENTS.md`.
 
 ## Projets sélectionnés
 
 | Projet | Objectif | Disponibilité |
 | --- | --- | --- |
+| **[VerifyLoop](https://github.com/alebgl77/VerifyLoop)** | Lancer automatiquement les contrôles après les modifications d’un agent, demander une correction en cas d’échec et empêcher la validation si l’agent assouplit les seuils protégés. | CLI + hooks · [Explorer les six cas](https://alebgl77.github.io/VerifyLoop/) |
+| **[AI Factory](https://github.com/alebgl77/ai-factory)** | Suivre les tâches des agents, examiner les décisions et leurs justificatifs, puis analyser le routage des modèles et le coût des tokens. | [Démo 3D sur données fictives](https://alebgl77.github.io/ai-factory/?lang=fr) · Pilote auto-hébergé |
 | **[Grafana LLMOps Forge](https://github.com/alebgl77/grafana-llmops-forge)** | Découvrir la télémétrie existante et générer des dashboards Grafana pour les coûts LLM, les agents, la qualité et la gouvernance. Contrôles automatisés des requêtes et déploiements ; revue visuelle distincte. | **[v2.0.5](https://github.com/alebgl77/grafana-llmops-forge/releases/tag/v2.0.5)** |
 | **[OpenShadow AI](https://github.com/alebgl77/open-shadow-ai)** | Croiser les signaux réseau, poste de travail et identité pour détecter le Shadow AI en auto-hébergement. Chaque constat distingue présence et usage observé. | **[v0.3.0 preview](https://github.com/alebgl77/open-shadow-ai/releases/tag/v0.3.0)** ; pilotes contrôlés |
 | **[FTP Deploy MCP](https://github.com/alebgl77/ftp-deploy-mcp)** | Déployer en FTP/FTPS/SFTP avec confinement des racines et épinglage de clé hôte. Confirmation, promotion par étapes et rollback relèvent du workflow durable optionnel (`stateDir`). | **[v0.3.2](https://github.com/alebgl77/ftp-deploy-mcp/releases/tag/v0.3.2)** ; npm + registre MCP |
@@ -23,6 +30,7 @@ J’accompagne les équipes de l’architecture à la mise en production de syst
 
 ### Preuves consultables
 
+- **[Étude VerifyLoop](https://github.com/alebgl77/VerifyLoop/tree/main/study)** · Trois agents de programmation ont chacun résolu six exercices JavaScript du premier coup. Les 18 solutions ont réussi les tests dès le départ. L’étude ne démontre donc aucun gain sur le taux de réussite initial. Nous avons ensuite introduit volontairement 18 régressions, une par solution. Les tests rapides n’en ont détecté aucune. La suite complète a détecté **18 régressions sur 18**, aussi bien en exécution directe avec npm que via VerifyLoop. Lors de la simulation, le hook a émis **18 demandes de correction**. Nous n’avons pas relancé les agents pour mesurer les corrections effectives.
 - **Forge :** [Requêtes PromQL générées exécutées sur Prometheus et contrôles E2E Grafana](https://github.com/alebgl77/grafana-llmops-forge#how-this-is-verified). La revue visuelle sémantique est une étape distincte, réalisée par une personne ou un agent.
 - **TierDecay :** [pilote contrôlé et replay du protocole](https://github.com/alebgl77/tierdecay/blob/main/benchmarks/pilot-v1/RESULTS.md) : 36 exécutions + 3 distillations ; **24 % d’économie estimée en replay** face à always-frontier. Le résultat **0,657×** compare le modèle rapide sans playbook au modèle frontier, avec des coûts normalisés de cache chaud. Ces résultats restent limités à cette fixture.
 - **FTP Deploy MCP :** [43 scénarios scriptés dans chacune des langues française et anglaise](https://github.com/alebgl77/ftp-deploy-mcp), avec un vrai client SDK MCP et un adaptateur distant en mémoire. Le dépôt détaille séparément la qualification des transports et des clients.
@@ -33,16 +41,16 @@ J’accompagne les équipes de l’architecture à la mise en production de syst
 
 **[Generative Engine Monitor](https://github.com/alebgl77/generative-engine-monitor)** compare la visibilité des marques dans les réponses des API fournisseurs, avec intervalles de confiance et rejeu des réponses conservées. **[dsh-plugin-otel-genai](https://github.com/alebgl77/dsh-plugin-otel-genai)** fournit une instrumentation télémétrique sans contenu. **[awesome-ai-architect](https://github.com/alebgl77/awesome-ai-architect)** cartographie le stack d’ingénierie GenAI.
 
-## Contributions amont
+## Autres contributions
 
 - **[OpenTelemetry semantic-conventions-conformance #504](https://github.com/open-telemetry/semantic-conventions-conformance/pull/504), fusionnée :** le mock OpenAI renvoie désormais `in_progress` au premier fetch d’une réponse en arrière-plan, ce qui permet au scénario de référence de vérifier que les spans `fetch_response` n’enregistrent l’usage que lorsque la réponse le contient.
-- **Grafana plugin-tools, fusionnées :** [scaffold Node 24](https://github.com/grafana/plugin-tools/pull/2830) et [guide de commits signés](https://github.com/grafana/plugin-tools/pull/2841).
-- **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046), documentation fusionnée :** chemins portables des sources d’agents et parité des consignes `CLAUDE.md`/`AGENTS.md`.
 - **[AgentShield #123](https://github.com/affaan-m/agentshield/pull/123), fusionnée :** découverte et classification des fichiers `.mcp.json` à la racine, avec tests de non-régression de sécurité.
-- **[OpenWiki #818](https://github.com/langchain-ai/openwiki/pull/818), fusionnée :** Mistral comme fournisseur de modèles.
 - **[Claude SEO #285](https://github.com/AgriciDaniel/claude-seo/pull/285) :** corrections de détection JSON-LD, [reprises dans v2.3.0 avec attribution](https://github.com/AgriciDaniel/claude-seo/pull/285#issuecomment-5623681972).
 
-En cours : [OpenTelemetry GenAI #516](https://github.com/open-telemetry/semantic-conventions-genai/pull/516), usage des tokens sur les spans `fetch_response`, approuvée par deux membres d'OpenTelemetry, en attente de l'approbation des mainteneurs ; [vLLM #69268](https://github.com/vllm-project/vllm/pull/69268), balises de raisonnement littérales préservées une fois la réponse Ripple commencée, en attente de revue.
+### Pull requests ouvertes
+
+- **[OpenTelemetry GenAI #833](https://github.com/open-telemetry/semantic-conventions-genai/pull/833)** · Un test de conformité pour détecter un double comptage des tokens dans les métriques lors de la récupération d’une réponse. Un premier relecteur a approuvé la proposition.
+- **[vLLM #69268](https://github.com/vllm-project/vllm/pull/69268)** · Préserver les balises de raisonnement littérales dans le texte d’une réponse Ripple déjà commencée.
 
 ## Travailler ensemble
 
@@ -54,4 +62,4 @@ Je travaille sur les exigences de preuve de l’EU AI Act, d’ISO/IEC 42001 et 
 
 Paris, France · Français, anglais et espagnol · [Contact](https://beguel.com/)
 
-<sub>Statut des projets et contributions revu le 27 novembre 2026. Les versions publiées et le source de développement sont distingués ci-dessus.</sub>
+<sub>État des projets et des contributions vérifié le 11 décembre 2026.</sub>

@@ -8,12 +8,19 @@ I help teams take GenAI from architecture to production, with measurable quality
 
 [Website](https://beguel.com/) · [LinkedIn](https://www.linkedin.com/in/beguel/) · [Malt](https://www.malt.fr/profile/alexandrebeguel) · [Technical portfolio](https://alebgl77.github.io/)
 
-**[VerifyLoop study](https://github.com/alebgl77/VerifyLoop/tree/main/study)** · Three coding agents each solved the same six tasks on the first try. We then seeded 18 regressions. Smoke tests missed all 18. The full suite caught every one. [Explore the six failure cases](https://alebgl77.github.io/VerifyLoop/).
+## Merged contributions
+
+- **[OpenTelemetry GenAI #516](https://github.com/open-telemetry/semantic-conventions-genai/pull/516)** · I updated the semantic conventions so `fetch_response` spans can carry the original generation’s token counts without counting them again in usage metrics.
+- **Grafana plugin-tools [#2830](https://github.com/grafana/plugin-tools/pull/2830) · [#2841](https://github.com/grafana/plugin-tools/pull/2841)** · I set Node.js 24 as the default in the plugin scaffold and documented how to sign commits.
+- **[LangChain OpenWiki #818](https://github.com/langchain-ai/openwiki/pull/818)** · I added Mistral as a model provider.
+- **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046)** · I documented portable paths for agent sources and aligned the guidance in `CLAUDE.md` and `AGENTS.md`.
 
 ## Selected projects
 
 | Project | Purpose | Availability |
 | --- | --- | --- |
+| **[VerifyLoop](https://github.com/alebgl77/VerifyLoop)** | Run checks automatically after agent edits, request corrections on failure and block validation if an agent weakens protected acceptance criteria. | CLI + hooks · [Explore the six cases](https://alebgl77.github.io/VerifyLoop/) |
+| **[AI Factory](https://github.com/alebgl77/ai-factory)** | Track agent tasks, review decisions and their supporting evidence, and inspect model routing and token costs. | [3D demo with fictional data](https://alebgl77.github.io/ai-factory/?lang=en) · Self-hosted pilot |
 | **[Grafana LLMOps Forge](https://github.com/alebgl77/grafana-llmops-forge)** | Discover existing telemetry and generate Grafana dashboards for LLM costs, agents, quality and governance. Automated query/deployment checks; separate visual review. | **[v2.0.5](https://github.com/alebgl77/grafana-llmops-forge/releases/tag/v2.0.5)** |
 | **[OpenShadow AI](https://github.com/alebgl77/open-shadow-ai)** | Correlate network, endpoint and identity signals for self-hosted Shadow AI discovery. Each finding distinguishes presence from observed usage. | **[v0.3.0 preview](https://github.com/alebgl77/open-shadow-ai/releases/tag/v0.3.0)**; controlled pilots |
 | **[FTP Deploy MCP](https://github.com/alebgl77/ftp-deploy-mcp)** | FTP/FTPS/SFTP deployment with root confinement and host-key pinning. Confirmation, staged promotion and rollback belong to the optional durable workflow (`stateDir`). | **[v0.3.2](https://github.com/alebgl77/ftp-deploy-mcp/releases/tag/v0.3.2)**; npm + MCP Registry |
@@ -23,6 +30,7 @@ I help teams take GenAI from architecture to production, with measurable quality
 
 ### Evidence you can inspect
 
+- **[VerifyLoop study](https://github.com/alebgl77/VerifyLoop/tree/main/study)** · Three coding agents solved six JavaScript tasks each on the first attempt. All 18 submissions passed, so the study showed no improvement in the initial pass rate. We then deliberately introduced 18 regressions, one per submission. Smoke tests missed all 18. The full suite caught **18/18** both directly via npm and through VerifyLoop. During replay, the hook issued **18 correction requests**. We did not run another agent turn to measure repairs.
 - **Forge:** [Generated PromQL queries executed against Prometheus and Grafana E2E checks](https://github.com/alebgl77/grafana-llmops-forge#how-this-is-verified). Semantic visual review is a separate human/agent step.
 - **TierDecay:** [controlled pilot and protocol replay](https://github.com/alebgl77/tierdecay/blob/main/benchmarks/pilot-v1/RESULTS.md): 36 executor runs + 3 distillations; **24% estimated savings in replay** versus always-frontier. The **0.657×** result compares the fast tier without a playbook with frontier, using normalized warm-cache costs. Both results are bounded to this fixture.
 - **FTP Deploy MCP:** [43 scripted scenarios in each of English and French](https://github.com/alebgl77/ftp-deploy-mcp), using a real MCP SDK client and an in-memory remote adapter. The repository documents transport and client qualification separately.
@@ -33,16 +41,16 @@ I help teams take GenAI from architecture to production, with measurable quality
 
 **[Generative Engine Monitor](https://github.com/alebgl77/generative-engine-monitor)** compares brand visibility in provider API responses, with confidence intervals and replay from stored responses. **[dsh-plugin-otel-genai](https://github.com/alebgl77/dsh-plugin-otel-genai)** provides content-free telemetry instrumentation. **[awesome-ai-architect](https://github.com/alebgl77/awesome-ai-architect)** maps the GenAI engineering stack.
 
-## Upstream contributions
+## Other contributions
 
 - **[OpenTelemetry semantic-conventions-conformance #504](https://github.com/open-telemetry/semantic-conventions-conformance/pull/504), merged:** the OpenAI mock now reports background responses as `in_progress` on the first fetch, so the reference scenario can check that `fetch_response` spans record usage only when the response carries it.
-- **Grafana plugin-tools, merged:** [Node 24 scaffold](https://github.com/grafana/plugin-tools/pull/2830) and [signed-commit guidance](https://github.com/grafana/plugin-tools/pull/2841).
-- **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046), merged documentation:** portable agent-source paths and `CLAUDE.md`/`AGENTS.md` guidance parity.
 - **[AgentShield #123](https://github.com/affaan-m/agentshield/pull/123), merged:** root `.mcp.json` discovery/classification and security regression coverage.
-- **[OpenWiki #818](https://github.com/langchain-ai/openwiki/pull/818), merged:** Mistral as a model provider.
 - **[Claude SEO #285](https://github.com/AgriciDaniel/claude-seo/pull/285):** JSON-LD detection fixes, [cherry-picked into v2.3.0 with attribution](https://github.com/AgriciDaniel/claude-seo/pull/285#issuecomment-5623681972).
 
-Open: [OpenTelemetry GenAI #516](https://github.com/open-telemetry/semantic-conventions-genai/pull/516), token usage on `fetch_response` spans, approved by two OpenTelemetry members, awaiting maintainer approval; [vLLM #69268](https://github.com/vllm-project/vllm/pull/69268), literal reasoning tags preserved once a Ripple answer has started, awaiting review.
+### Open pull requests
+
+- **[OpenTelemetry GenAI #833](https://github.com/open-telemetry/semantic-conventions-genai/pull/833)** · A conformance test to detect duplicate token usage metrics when fetching a response. One reviewer has approved the change.
+- **[vLLM #69268](https://github.com/vllm-project/vllm/pull/69268)** · Preserve literal reasoning tags once a Ripple answer has started.
 
 ## Work with me
 
@@ -54,4 +62,4 @@ I work with EU AI Act, ISO/IEC 42001 and NIST AI RMF evidence requirements. My w
 
 Paris, France · French, English and Spanish · [Contact](https://beguel.com/)
 
-<sub>Project and contribution status reviewed 27 November 2026. Releases and development source are distinguished above.</sub>
+<sub>Project and contribution status reviewed on 11 December 2026.</sub>
