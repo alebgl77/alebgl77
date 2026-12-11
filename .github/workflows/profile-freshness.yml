@@ -6,7 +6,11 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/profile-freshness.yml']
+    paths:
+      - '.github/workflows/profile-freshness.yml'
+      - 'scripts/**'
+      - 'README*.md'
+      - 'case-studies/**'
 
 permissions:
   contents: read

@@ -1,4 +1,6 @@
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest.mock import patch
 from urllib.error import HTTPError
 
@@ -13,6 +15,41 @@ class FreshnessTests(unittest.TestCase):
             self.assertFalse(any("VerifyLoop/tree/main/study" in e for e in valid))
             broken = source.replace("VerifyLoop/tree/main/study", "wrong")
             self.assertTrue(any("study" in problem for problem in p.check_document(name, broken, lang)))
+
+    def test_profile_and_website_use_localized_case_links(self):
+        for name, lang in p.LOCALES.items():
+            case = "case-studies/" + p.CASES[lang]
+            for label, src in ((name, f"[Case]({case})"),
+                               (p.SITE + lang, f'<a href="{p.PROFILE}{case}">Case</a>')):
+                with self.subTest(page=label):
+                    good = list(p.check_document(label, src, lang))
+                    self.assertFalse(any(case in msg for msg in good))
+                    bad = src.replace(case, "case-studies/wrong.md")
+                    self.assertTrue(any(case in msg for msg in p.check_document(label, bad, lang)))
+
+    def test_missing_case_files_are_reported_by_language(self):
+        with TemporaryDirectory() as tmp:
+            for name, lang in p.LOCALES.items():
+                issues = list(p.check_case(name, lang, Path(tmp)))
+                self.assertIn("case-studies/" + p.CASES[lang], issues[0])
+
+    def test_translations_and_return_links(self):
+        with TemporaryDirectory() as tmp:
+            folder = Path(tmp) / "case-studies"
+            folder.mkdir()
+            path = folder / p.CASES["fr/"]
+            good = ("# Title\n[English](document-assistant.md) "
+                    "[Español](asistente-documental.es.md) "
+                    "[Profile](../README.fr.md) [Site](https://alebgl77.github.io/fr/)")
+            path.write_text(good, encoding="utf-8")
+            self.assertEqual(list(p.check_case("README.fr.md", "fr/", Path(tmp))), [])
+            bad = good.replace("English", "Español").replace(".fr.md", ".es.md").replace("/fr/", "/")
+            path.write_text(bad, encoding="utf-8")
+            errors = list(p.check_case("README.fr.md", "fr/", Path(tmp)))
+            self.assertEqual(len(errors), 3)
+            self.assertIn("English", errors[0])
+            self.assertIn("../README.fr.md", errors[1])
+            self.assertIn(p.SITE + "fr/", errors[2])
 
     def test_wrong_version_and_status_section(self):
         tag = p.RELEASES["grafana-llmops-forge"][0]

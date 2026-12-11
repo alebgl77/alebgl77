@@ -17,6 +17,9 @@ API = "https://api.github.com/repos/"
 USER = "https://github.com/alebgl77/"
 SITE = "https://alebgl77.github.io/"
 LOCALES = {"README.md": "", "README.fr.md": "fr/", "README.es.md": "es/"}
+CASES = {"": "document-assistant.md", "fr/": "assistant-documentaire.fr.md",
+         "es/": "asistente-documental.es.md"}
+PROFILE = USER + "alebgl77/blob/main/"
 # Include closed-but-cherry-picked Claude SEO separately from merged work.
 OTEL = "open-telemetry/semantic-conventions-genai/pull/"
 PULLS = {
@@ -80,6 +83,26 @@ def fetch(url):
     raise Unavailable(f"{url} ({reason}). Check access or rate limits and rerun manually.")
 
 
+def check_case(name, locale, root=Path(".")):
+    path = Path("case-studies") / CASES[locale]
+    label = path.as_posix()
+    try:
+        source = (root / path).read_text(encoding="utf-8")
+    except (OSError, UnicodeError) as exc:
+        yield f"{label} — restore readable UTF-8 case study ({type(exc).__name__})"
+        return
+    if not re.search(r"^#\s+\S", source, re.M):
+        yield f"{label} — restore the case study title"
+    links = set(re.findall(r"\[([^]]+)\]\(([^)]+)\)", source))
+    languages = {"": "English", "fr/": "Français", "es/": "Español"}
+    for other, file in CASES.items():
+        if other != locale and (languages[other], file) not in links:
+            yield f"{label} — link {languages[other]} to {file}"
+    for target in ("../" + name, SITE + locale):
+        if not any(url == target for _, url in links):
+            yield f"{label} — restore return link to {target}"
+
+
 def check_document(name, source, locale):
     is_site = name.startswith(SITE)
     if is_site:
@@ -89,6 +112,9 @@ def check_document(name, source, locale):
     else:
         links = set(re.findall(r"\]\(([^)]+)\)", source))
         required = (set(LOCALES) - {name}) | {SITE + locale}
+    case_link = (PROFILE if is_site else "") + "case-studies/" + CASES[locale]
+    if case_link not in links:
+        yield f"{name} — link the case study for {locale.strip('/') or 'en'} to {case_link}"
     required |= {USER + repo for repo in RELEASES}
     required |= {USER + "VerifyLoop/tree/main/study", SITE + "VerifyLoop/",
                  SITE + "ai-factory/?lang=" + ("fr" if locale == "fr/" else "en")}
@@ -141,7 +167,14 @@ def remote_checks(get):
 
 def audit(get=fetch):
     for name, locale in LOCALES.items():
-        yield from check_document(name, Path(name).read_text(encoding="utf-8"), locale)
+        yield from check_case(name, locale)
+        try:
+            source = Path(name).read_text(encoding="utf-8")
+        except (OSError, UnicodeError) as exc:
+            yield f"{name} — restore readable UTF-8 profile ({type(exc).__name__})"
+        else:
+            yield from check_document(name, source, locale)
+    for locale in LOCALES.values():
         yield from check_document(SITE + locale, get(SITE + locale), locale)
     for path in ("VerifyLoop/", "ai-factory/?lang=en", "ai-factory/?lang=fr"):
         if "<html" not in get(SITE + path).lower():
@@ -157,14 +190,21 @@ def main():
     except Unavailable as exc:
         issues.append(f"Incomplete check — {exc}")
     report = ["## Profile and portfolio freshness", "",
-              "Scope — three profile READMEs and three published pages, linked PRs, "
+              "Scope — three profile READMEs, three case studies, three published pages, linked PRs, "
               "published releases, language navigation, study and demo links.", ""]
     if issues:
-        report.extend("- " + item for item in issues)
-        report += ["", "Review the affected EN, FR and ES text in alebgl77/alebgl77 and "
-                   "alebgl77/alebgl77.github.io before changing the audit baseline."]
+        report += [f"### {len(issues)} checks need attention", ""]
+        for item in issues:
+            target = item.split(" — ", 1)[0]
+            if target in LOCALES or target in {"case-studies/" + f for f in CASES.values()}:
+                item = item.replace(target, f"[{target}]({PROFILE}{target})", 1)
+            report.append("- " + item)
+        report += ["", "Use the linked file or page to correct the affected language. "
+                   "For a status or release change, review all three profile READMEs and "
+                   "[portfolio pages](https://github.com/alebgl77/alebgl77.github.io) "
+                   "before editing PULLS or RELEASES in scripts/profile_freshness.py."]
     else:
-        report.append(f"Passed for six documents, {len(PULLS)} PRs and {len(RELEASES)} release feeds.")
+        report.append(f"Passed for nine documents, {len(PULLS)} PRs and {len(RELEASES)} release feeds.")
     report += ["", "Read-only check. No edits or review date changes were made."]
     print("\n".join(report))
     if os.getenv("GITHUB_STEP_SUMMARY"):
