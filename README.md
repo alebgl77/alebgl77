@@ -1,32 +1,35 @@
-# Alexandre Beguel · Agentic AI Architect & external CAIO
+![Alexandre Beguel · I build AI agents you can audit.](assets/identity.jpg)
 
-**English** · [Français](README.fr.md) · [Español](README.es.md)
+**[Try Claude, Inc.](https://alebgl77.github.io/claude-inc/?skill=ai-data-steward&agent=gemini-cli#one-skill)** · The CRM says 14 days. Billing says 7. What should the agent tell Sales?
 
-I help teams take GenAI from architecture to production, with measurable quality, cost and governance. Based in Paris, I am the founder of Digitalizor and an external Chief AI Officer (CAIO), with 20 years of experience across IT, data and AI.
+[Inspect a changed test threshold](https://alebgl77.github.io/VerifyLoop/challenge.html#eval) · **[An internal AI assistant in production in about two months](case-studies/document-assistant.md)**
 
-**[An internal AI assistant in production in about two months](case-studies/document-assistant.md)** · I worked with IT to deploy a document assistant that respects SharePoint permissions and tracks token usage by model.
+**Merged contributions** · [OpenTelemetry GenAI #516](https://github.com/open-telemetry/semantic-conventions-genai/pull/516) · Grafana [#2830](https://github.com/grafana/plugin-tools/pull/2830) · [#2841](https://github.com/grafana/plugin-tools/pull/2841) · [LangChain OpenWiki #818](https://github.com/langchain-ai/openwiki/pull/818) · [LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046)
 
-[Website](https://beguel.com/) · [LinkedIn](https://www.linkedin.com/in/beguel/) · [Malt](https://www.malt.fr/profile/alexandrebeguel) · [Technical portfolio](https://alebgl77.github.io/)
-
-## Merged contributions
-
-- **[OpenTelemetry GenAI #516](https://github.com/open-telemetry/semantic-conventions-genai/pull/516)** · I updated the semantic conventions so `fetch_response` spans can carry the original generation’s token counts without counting them again in usage metrics.
-- **Grafana plugin-tools [#2830](https://github.com/grafana/plugin-tools/pull/2830) · [#2841](https://github.com/grafana/plugin-tools/pull/2841)** · I set Node.js 24 as the default in the plugin scaffold and documented how to sign commits.
-- **[LangChain OpenWiki #818](https://github.com/langchain-ai/openwiki/pull/818)** · I added Mistral as a model provider.
-- **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046)** · I documented portable paths for agent sources and aligned the guidance in `CLAUDE.md` and `AGENTS.md`.
+**English** · [Français](README.fr.md) · [Español](README.es.md) · [Website](https://beguel.com/) · [LinkedIn](https://www.linkedin.com/in/beguel/) · [Malt](https://www.malt.fr/profile/alexandrebeguel) · [Technical portfolio](https://alebgl77.github.io/)
 
 ## Selected projects
 
-| Project | Purpose | Availability |
-| --- | --- | --- |
-| **[VerifyLoop](https://github.com/alebgl77/VerifyLoop)** | Run checks automatically after agent edits, request corrections on failure and block validation if an agent weakens protected acceptance criteria. | [See how a lowered threshold is caught](https://alebgl77.github.io/VerifyLoop/challenge.html#eval) · [Explore six cases](https://alebgl77.github.io/VerifyLoop/) |
-| **[AI Factory](https://github.com/alebgl77/ai-factory)** | Track agent tasks, review decisions and their supporting evidence, and inspect model routing and token costs. | [Can the agent retry an ERP write safely?](https://alebgl77.github.io/ai-factory/docs/agent-approval.html) · [3D demo with fictional data](https://alebgl77.github.io/ai-factory/?lang=en) |
-| **[Grafana LLMOps Forge](https://github.com/alebgl77/grafana-llmops-forge)** | Discover existing telemetry and generate Grafana dashboards for LLM costs, agents, quality and governance. Automated query/deployment checks; separate visual review. | **[v2.0.5](https://github.com/alebgl77/grafana-llmops-forge/releases/tag/v2.0.5)** |
-| **[OpenShadow AI](https://github.com/alebgl77/open-shadow-ai)** | Correlate network, endpoint and identity signals for self-hosted Shadow AI discovery. Each finding distinguishes presence from observed usage. | **[v0.3.0 preview](https://github.com/alebgl77/open-shadow-ai/releases/tag/v0.3.0)**; controlled pilots |
-| **[FTP Deploy MCP](https://github.com/alebgl77/ftp-deploy-mcp)** | FTP/FTPS/SFTP deployment with root confinement and host-key pinning. Confirmation, staged promotion and rollback belong to the optional durable workflow (`stateDir`). | **[v0.3.2](https://github.com/alebgl77/ftp-deploy-mcp/releases/tag/v0.3.2)**; npm + MCP Registry |
-| **[OpenSpanGuard](https://github.com/alebgl77/openspanguard)** | Enrich OTLP/HTTP JSON generation spans with evaluation signals and coverage, preserving trace identity and timestamps. | **Developer preview**; source + offline demo |
-| **[TierDecay](https://github.com/alebgl77/tierdecay)** | Certify cheaper model tiers for recurring coding tasks, with statistical checks and recertification when models change. | **[v0.5.0](https://github.com/alebgl77/tierdecay/releases/tag/v0.5.0)**; CLI + MCP |
-| **[Claude, Inc.](https://github.com/alebgl77/claude-inc)** | Structured project workflows with departmental skill manuals, bounded reviews and artifact records. | [Build a release plan](https://alebgl77.github.io/claude-inc/missions.html#mission=release) · **[v1.5.1](https://github.com/alebgl77/claude-inc/releases/tag/v1.5.1)** · 54 manuals across 8 departments. The `main` branch has 64 across 9 departments, including CAIO and Growth. |
+- **[Claude, Inc.](https://github.com/alebgl77/claude-inc)** · Try one skill in Claude Code, Codex or Gemini CLI. [Build a release plan](https://alebgl77.github.io/claude-inc/missions.html#mission=release) · **[v1.5.1](https://github.com/alebgl77/claude-inc/releases/tag/v1.5.1)** · 54 manuals across 8 departments. The `main` branch has 64 across 9 departments, including CAIO and Growth.
+
+- **[VerifyLoop](https://github.com/alebgl77/VerifyLoop)** · Run checks after edits and withhold a pass if an agent weakens protected criteria. [See how a lowered threshold is caught](https://alebgl77.github.io/VerifyLoop/challenge.html#eval) · [Explore six cases](https://alebgl77.github.io/VerifyLoop/)
+
+- **[AI Factory](https://github.com/alebgl77/ai-factory)** · Track agent tasks, review decisions and their supporting evidence, and inspect model routing and token costs. [Can the agent retry an ERP write safely?](https://alebgl77.github.io/ai-factory/docs/agent-approval.html) · [3D demo with fictional data](https://alebgl77.github.io/ai-factory/?lang=en)
+
+- **[Grafana LLMOps Forge](https://github.com/alebgl77/grafana-llmops-forge)** · Discover existing telemetry and generate Grafana dashboards for LLM costs, agents, quality and governance. Automated query/deployment checks; separate visual review. **[v2.0.5](https://github.com/alebgl77/grafana-llmops-forge/releases/tag/v2.0.5)**
+
+<details>
+<summary>Four more projects</summary>
+
+- **[OpenShadow AI](https://github.com/alebgl77/open-shadow-ai)** · Correlate network, endpoint and identity signals for self-hosted Shadow AI discovery. Each finding distinguishes presence from observed usage. **[v0.3.0 preview](https://github.com/alebgl77/open-shadow-ai/releases/tag/v0.3.0)**; controlled pilots
+
+- **[TierDecay](https://github.com/alebgl77/tierdecay)** · Certify cheaper model tiers for recurring coding tasks, with statistical checks and recertification when models change. **[v0.5.0](https://github.com/alebgl77/tierdecay/releases/tag/v0.5.0)**; CLI + MCP
+
+- **[OpenSpanGuard](https://github.com/alebgl77/openspanguard)** · Enrich OTLP/HTTP JSON generation spans with evaluation signals and coverage, preserving trace identity and timestamps. **Developer preview**; source + offline demo
+
+- **[FTP Deploy MCP](https://github.com/alebgl77/ftp-deploy-mcp)** · FTP/FTPS/SFTP deployment with root confinement and host-key pinning. Confirmation, staged promotion and rollback belong to the optional durable workflow (`stateDir`). **[v0.3.2](https://github.com/alebgl77/ftp-deploy-mcp/releases/tag/v0.3.2)**; npm + MCP Registry
+
+</details>
 
 ### Evidence you can inspect
 
@@ -41,6 +44,13 @@ I help teams take GenAI from architecture to production, with measurable quality
 
 **[Generative Engine Monitor](https://github.com/alebgl77/generative-engine-monitor)** compares brand visibility in provider API responses, with confidence intervals and replay from stored responses. **[dsh-plugin-otel-genai](https://github.com/alebgl77/dsh-plugin-otel-genai)** provides content-free telemetry instrumentation. **[awesome-ai-architect](https://github.com/alebgl77/awesome-ai-architect)** maps the GenAI engineering stack.
 
+## Merged contributions
+
+- **[OpenTelemetry GenAI #516](https://github.com/open-telemetry/semantic-conventions-genai/pull/516)** · I updated the semantic conventions so `fetch_response` spans can carry the original generation’s token counts without counting them again in usage metrics.
+- **Grafana plugin-tools [#2830](https://github.com/grafana/plugin-tools/pull/2830) · [#2841](https://github.com/grafana/plugin-tools/pull/2841)** · I set Node.js 24 as the default in the plugin scaffold and documented how to sign commits.
+- **[LangChain OpenWiki #818](https://github.com/langchain-ai/openwiki/pull/818)** · I added Mistral as a model provider.
+- **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046)** · I documented portable paths for agent sources and aligned the guidance in `CLAUDE.md` and `AGENTS.md`.
+
 ## Other contributions
 
 - **[OpenTelemetry semantic-conventions-conformance #504](https://github.com/open-telemetry/semantic-conventions-conformance/pull/504), merged:** the OpenAI mock now reports background responses as `in_progress` on the first fetch, so the reference scenario can check that `fetch_response` spans record usage only when the response carries it.
@@ -53,6 +63,10 @@ I help teams take GenAI from architecture to production, with measurable quality
 - **[vLLM #69268](https://github.com/vllm-project/vllm/pull/69268)** · Preserve literal reasoning tags once a Ripple answer has started.
 
 ## Work with me
+
+I help teams take GenAI from architecture to production, with measurable quality, cost and governance. Based in Paris, I am the founder of Digitalizor and an external Chief AI Officer (CAIO), with 20 years of experience across IT, data and AI.
+
+I worked with IT to deploy a document assistant that respects SharePoint permissions and tracks token usage by model.
 
 Architecture and RAG · evaluation, LLMOps and FinOps · AI inventories and audit evidence · controlled tool access · external CAIO and team training.
 
