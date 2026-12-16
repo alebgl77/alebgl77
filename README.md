@@ -9,21 +9,15 @@
 
 </div>
 
-## If you turned off your AI tomorrow, who would miss it?
+**20 years in IT and data.** I advise technology leaders on AI architecture and build production systems with their teams.
 
-I start with the work people would have to do by hand. I draw on **20 years in IT and data** to help business and technology leaders decide where AI is worth the investment. Then I build and deploy it with their teams.
+## Selected work
 
-<a href="case-studies/document-assistant.md"><img src="assets/document-access.webp" width="92" align="right" alt="A document assistant with access controls"></a>
+**[OpenTelemetry GenAI](https://github.com/open-telemetry/semantic-conventions-genai/pull/516)** · Helped specify how to record token usage when retrieving asynchronous responses.
 
-For one client, that meant searching internal documents for answers. In **about two months**, I worked with IT to launch an assistant that respects each employee’s access rights. IT could track adoption from day one.
+**[LangChain OpenWiki](https://github.com/langchain-ai/openwiki/pull/818)** · Added support for Mistral models without introducing a new dependency.
 
-**[Architecture and adoption metrics →](case-studies/document-assistant.md)**
-
-## Merged contributions
-
-**Reading a response twice shouldn’t double the token count.** I helped define how [OpenTelemetry GenAI](https://github.com/open-telemetry/semantic-conventions-genai/pull/516) attributes usage to the original generation and [updated the test server](https://github.com/open-telemetry/semantic-conventions-conformance/pull/504) to simulate a response still in progress.
-
-I added [Mistral support to LangChain OpenWiki](https://github.com/langchain-ai/openwiki/pull/818) and fixed [project configuration discovery in AgentShield](https://github.com/affaan-m/agentshield/pull/123).
+**[AI assistant on Azure](case-studies/document-assistant.md)** · Deployed a document assistant with SharePoint permissions and Grafana dashboards.
 
 ## Interactive demos
 
@@ -57,6 +51,8 @@ Other tools · [Generative Engine Monitor](https://github.com/alebgl77/generativ
 <details>
 <summary>Additional contributions and open proposals</summary>
 
+- **[OpenTelemetry #504](https://github.com/open-telemetry/semantic-conventions-conformance/pull/504)** · Updated the test server to simulate an asynchronous response still in progress.
+- **[AgentShield #123](https://github.com/affaan-m/agentshield/pull/123)** · Fixed detection of project-level `.mcp.json` files.
 - **Grafana [#2830](https://github.com/grafana/plugin-tools/pull/2830) · [#2841](https://github.com/grafana/plugin-tools/pull/2841)** · I updated the Grafana plugin template to use Node.js 24 and documented commit signing.
 - **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046)** · I documented portable agent paths in LibreChat.
 - **[Claude SEO #285](https://github.com/AgriciDaniel/claude-seo/pull/285)** · [The maintainers incorporated the JSON-LD fix into v2.3.0.](https://github.com/AgriciDaniel/claude-seo/pull/285#issuecomment-5623681972)

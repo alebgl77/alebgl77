@@ -9,21 +9,15 @@
 
 </div>
 
-## Si votre IA s’arrêtait demain, à qui manquerait-elle ?
+**20 ans d’expérience en informatique et en data.** Je conseille les DSI sur leurs choix d’architecture et déploie des systèmes d’IA avec leurs équipes.
 
-Je pars du travail que vos équipes devraient refaire à la main. Avec **20 ans d’expérience en informatique et en data**, j’aide les métiers et la DSI à choisir où investir dans l’IA. Puis je conçois et déploie les systèmes avec eux.
+## Projets et contributions
 
-<a href="case-studies/assistant-documentaire.fr.md"><img src="assets/document-access.webp" width="92" align="right" alt="Assistant documentaire avec contrôle des accès"></a>
+**[OpenTelemetry GenAI](https://github.com/open-telemetry/semantic-conventions-genai/pull/516)** · Contribution aux conventions de suivi des tokens pour les réponses asynchrones.
 
-Chez un client, il s’agissait de trouver une réponse dans la documentation interne. En **deux mois environ**, j’ai déployé avec la DSI un assistant qui respecte les droits d’accès de chacun. La DSI pouvait suivre son adoption dès le premier jour.
+**[LangChain OpenWiki](https://github.com/langchain-ai/openwiki/pull/818)** · Intégration des modèles Mistral sans dépendance supplémentaire.
 
-**[Architecture et suivi de l’adoption →](case-studies/assistant-documentaire.fr.md)**
-
-## Contributions fusionnées
-
-**Relire une réponse ne doit pas doubler le nombre de tokens comptabilisés.** J’ai contribué à définir comment [OpenTelemetry GenAI](https://github.com/open-telemetry/semantic-conventions-genai/pull/516) rattache la consommation à la génération initiale. J’ai aussi [adapté le serveur de test](https://github.com/open-telemetry/semantic-conventions-conformance/pull/504) pour simuler une réponse en cours de génération.
-
-J’ai ajouté [la prise en charge de Mistral dans LangChain OpenWiki](https://github.com/langchain-ai/openwiki/pull/818) et corrigé [la détection des fichiers de configuration dans AgentShield](https://github.com/affaan-m/agentshield/pull/123).
+**[Assistant IA sur Azure](case-studies/assistant-documentaire.fr.md)** · Mise en production avec droits d’accès SharePoint et suivi des usages dans Grafana.
 
 ## Démos interactives
 
@@ -57,6 +51,8 @@ Autres outils · [Generative Engine Monitor](https://github.com/alebgl77/generat
 <details>
 <summary>Autres contributions et propositions en cours</summary>
 
+- **[OpenTelemetry #504](https://github.com/open-telemetry/semantic-conventions-conformance/pull/504)** · J’ai adapté le serveur de test pour simuler une réponse asynchrone encore en cours de génération.
+- **[AgentShield #123](https://github.com/affaan-m/agentshield/pull/123)** · J’ai corrigé la détection des fichiers `.mcp.json` à la racine des projets.
 - **Grafana [#2830](https://github.com/grafana/plugin-tools/pull/2830) · [#2841](https://github.com/grafana/plugin-tools/pull/2841)** · J’ai mis à jour le modèle de plugin Grafana pour utiliser Node.js 24 et documenté la signature des commits.
 - **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046)** · J’ai documenté les chemins portables des agents dans LibreChat.
 - **[Claude SEO #285](https://github.com/AgriciDaniel/claude-seo/pull/285)** · [L’équipe a intégré le correctif JSON-LD à la version 2.3.0.](https://github.com/AgriciDaniel/claude-seo/pull/285#issuecomment-5623681972)
