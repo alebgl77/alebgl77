@@ -1,7 +1,5 @@
 ![Alexandre Beguel · Arquitecto de IA y datos. Diseño sistemas que los equipos pueden operar, medir y mejorar.](assets/ai-data-architect.jpg)
 
-**[Probar Claude, Inc.](https://alebgl77.github.io/claude-inc/?skill=ai-data-steward&agent=gemini-cli#one-skill)** · El CRM indica 14 días de prueba y el sistema de facturación indica 7. ¿Qué debe responder el agente a ventas?
-
 [Revisar un umbral de prueba modificado](https://alebgl77.github.io/VerifyLoop/challenge.html#eval) · **[Un asistente de IA en producción en unos dos meses](case-studies/asistente-documental.es.md)**
 
 **Contribuciones integradas** · [OpenTelemetry GenAI #516](https://github.com/open-telemetry/semantic-conventions-genai/pull/516) · Grafana [#2830](https://github.com/grafana/plugin-tools/pull/2830) · [#2841](https://github.com/grafana/plugin-tools/pull/2841) · [LangChain OpenWiki #818](https://github.com/langchain-ai/openwiki/pull/818) · [LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046)

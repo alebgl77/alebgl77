@@ -1,7 +1,5 @@
 ![Alexandre Beguel · AI & Data Architect. I build AI systems that teams can run, measure and improve.](assets/ai-data-architect.jpg)
 
-**[Try Claude, Inc.](https://alebgl77.github.io/claude-inc/?skill=ai-data-steward&agent=gemini-cli#one-skill)** · The CRM says 14 days. Billing says 7. What should the agent tell Sales?
-
 [Inspect a changed test threshold](https://alebgl77.github.io/VerifyLoop/challenge.html#eval) · **[An internal AI assistant in production in about two months](case-studies/document-assistant.md)**
 
 **Merged contributions** · [OpenTelemetry GenAI #516](https://github.com/open-telemetry/semantic-conventions-genai/pull/516) · Grafana [#2830](https://github.com/grafana/plugin-tools/pull/2830) · [#2841](https://github.com/grafana/plugin-tools/pull/2841) · [LangChain OpenWiki #818](https://github.com/langchain-ai/openwiki/pull/818) · [LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046)
