@@ -1,6 +1,6 @@
 # Banner artwork
 
-The marks in `ai-data-architect.jpg` identify tools and projects. Their inclusion does not imply sponsorship or affiliation. Trademarks belong to their respective owners.
+The marks in `ai-data-architect.jpg` and `architect-mobile.jpg` identify tools and projects. Their inclusion does not imply sponsorship or affiliation. Trademarks belong to their respective owners.
 
 - [Simple Icons](https://github.com/simple-icons/simple-icons) · OpenTelemetry, Prometheus, Grafana and GitHub
 - [Lobe Icons](https://github.com/lobehub/lobe-icons) · OpenAI, Claude, Gemini, Mistral, Hugging Face, Azure and Google Cloud
