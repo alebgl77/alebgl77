@@ -30,6 +30,15 @@ PULLS = {
     "LibreChat-AI/LibreChat/pull/15046": "merged",
     "open-telemetry/semantic-conventions-conformance/pull/504": "merged",
     "affaan-m/agentshield/pull/123": "merged",
+    "open-telemetry/semantic-conventions-genai/pull/864": "open",
+    "open-telemetry/semantic-conventions-conformance/pull/696": "open",
+    "luk3skyw4lker/mcp-toolbox/pull/1": "merged",
+    "google/elephant-goldfish-model/pull/681": "merged",
+    "hashgraph-online/awesome-ai-plugins/pull/1814": "merged",
+    "adriannovegil/awesome-observability/pull/114": "merged",
+    "punkpeye/awesome-mcp-servers/pull/10642": "merged",
+    "googleapis/mcp-toolbox/pull/4851": "open",
+    "googleapis/mcp-toolbox/pull/4855": "open",
     "AgriciDaniel/claude-seo/pull/285": "closed",
     "open-telemetry/opentelemetry-python-genai/pull/1298": "open",
     "vllm-project/vllm/pull/69268": "open",
@@ -47,6 +56,34 @@ RELEASES = {
     "claude-inc": ("v1.5.1", False),
     "harnessmeter": ("v0.3.0", False),
 }
+OTHER_PROJECTS = {
+    "AnswerLineage",
+    "dsh-plugin-otel-genai",
+    "generative-engine-monitor",
+    "awesome-ai-architect",
+    "pilovo",
+    "promptor",
+    "design-md-viewer",
+    "open-fullscreenshot",
+}
+ENGINEERING_LINKS = {
+    "https://github.com/google/agentmesh/issues/1081#issuecomment-7692827236",
+    "https://github.com/anthropics/skills/discussions/2376",
+    "https://github.com/microsoft/agent-governance-toolkit/issues/4363#issuecomment-7749200663",
+    "https://github.com/huggingface/transformers/pull/49043#discussion_r4660684384",
+    "https://github.com/TencentCloud/TencentDB-Agent-Memory/issues/2085#issuecomment-7677733989",
+}
+
+
+def demo_links(locale):
+    french = locale == "fr/"
+    return {
+        SITE + "VerifyLoop/challenge.html#" + ("fr/eval" if french else "eval"),
+        SITE + "ai-factory/docs/" + ("validation-agent.html" if french else "agent-approval.html"),
+        SITE + "claude-inc/missions.html#mission=release",
+    }
+
+
 OPEN = re.compile(r"(?:^### |<h3>)(?:Open pull requests|Pull requests ouvertes|"
                   r"Pull requests abiertas|Propositions en cours de revue|Propuestas en revisión)", re.M)
 
@@ -115,7 +152,13 @@ def check_document(name, source, locale):
     case_link = (PROFILE if is_site else "") + "case-studies/" + CASES[locale]
     if case_link not in links:
         yield f"{name} — link the case study for {locale.strip('/') or 'en'} to {case_link}"
-    required |= {USER + repo for repo in RELEASES}
+    required |= {USER + repo for repo in set(RELEASES) | OTHER_PROJECTS}
+    required |= ENGINEERING_LINKS | demo_links(locale)
+    if is_site:
+        if 'id="portfolio"' not in source:
+            yield f"{name} — restore the portfolio anchor"
+    else:
+        required.add(SITE + locale + "#portfolio")
     required |= {USER + "VerifyLoop/tree/main/study", SITE + "VerifyLoop/",
                  SITE + "ai-factory/?lang=" + ("fr" if locale == "fr/" else "en")}
     for link in sorted(required - links):
@@ -145,7 +188,7 @@ def check_document(name, source, locale):
             block = re.sub(r"<[^>]*>", " ", block)
         else:
             block = re.sub(r"\]\([^)]+\)", "]", block)
-            if repo != "harnessmeter" and USER + repo + "/releases/tag/" + tag not in links:
+            if USER + repo + "/releases/tag/" + tag not in links:
                 yield f"{name} — check {repo} release link for {tag}"
         if not re.search(r"(?<![\d.])" + re.escape(tag.removeprefix("v")) + r"(?![\d.])", block):
             yield f"{name} — verify displayed version for {repo} against {tag}"
@@ -176,9 +219,11 @@ def audit(get=fetch):
             yield from check_document(name, source, locale)
     for locale in LOCALES.values():
         yield from check_document(SITE + locale, get(SITE + locale), locale)
-    for path in ("VerifyLoop/", "ai-factory/?lang=en", "ai-factory/?lang=fr"):
-        if "<html" not in get(SITE + path).lower():
-            yield f"{SITE}{path} — expected an HTML demo"
+    demos = {SITE + path for path in ("VerifyLoop/", "ai-factory/?lang=en", "ai-factory/?lang=fr")}
+    demos.update(url.split("#")[0] for locale in LOCALES.values() for url in demo_links(locale))
+    for url in sorted(demos):
+        if "<html" not in get(url).lower():
+            yield f"{url} — expected an HTML demo"
     get(API + "alebgl77/VerifyLoop/contents/study/README.md")
     yield from remote_checks(get)
 

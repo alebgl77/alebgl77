@@ -95,3 +95,33 @@ class FreshnessTests(unittest.TestCase):
             p.fetch(p.SITE)
         self.assertEqual(get.call_count, 1)
         self.assertNotIn("Authorization", get.call_args.args[0].headers)
+
+    def test_selected_work_must_link_to_evidence_in_each_language(self):
+        for name, locale in p.LOCALES.items():
+            source = Path(name).read_text(encoding="utf-8")
+            self.assertEqual(list(p.check_document(name, source, locale)), [])
+            for url in p.ENGINEERING_LINKS | p.demo_links(locale) | {p.USER + "AnswerLineage"}:
+                with self.subTest(page=name, url=url):
+                    errors = list(p.check_document(name, source.replace(url, "missing"), locale))
+                    self.assertTrue(any(url in e for e in errors))
+
+    def test_fork_and_upstream_are_separate(self):
+        fork = "https://github.com/luk3skyw4lker/mcp-toolbox/pull/1"
+        upstream = "https://github.com/googleapis/mcp-toolbox/pull/4851"
+        for name, locale in p.LOCALES.items():
+            text = Path(name).read_text(encoding="utf-8")
+            swapped = text.replace(fork, "TEMP").replace(upstream, fork).replace("TEMP", upstream)
+            errors = list(p.check_document(name, swapped, locale))
+            for url in (upstream, fork):
+                self.assertTrue(any("move " + url in msg for msg in errors))
+
+    def test_portfolio_fragment_on_both_sides(self):
+        for name, lang in p.LOCALES.items():
+            base = p.SITE + lang
+            target = base + "#portfolio"
+            self.assertTrue(any(target in e for e in p.check_document(name, "", lang)))
+            md = f"[All]({target})"
+            self.assertFalse(any(target in e for e in p.check_document(name, md, lang)))
+            self.assertTrue(any("anchor" in e for e in p.check_document(base, "", lang)))
+            page = '<section id="portfolio"></section>'
+            self.assertFalse(any("anchor" in e for e in p.check_document(base, page, lang)))

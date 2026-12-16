@@ -11,63 +11,95 @@
 
 **20 años de experiencia en tecnología y datos.** Asesoro a los responsables de TI en decisiones de arquitectura y despliego sistemas de IA con sus equipos.
 
-## Proyectos y contribuciones
+## Contribuciones de código abierto
 
-**[OpenTelemetry GenAI](https://github.com/open-telemetry/semantic-conventions-genai/pull/516)** · Contribuí a definir cómo registrar el consumo de tokens al recuperar respuestas asíncronas.
+**[OpenTelemetry GenAI](https://github.com/open-telemetry/semantic-conventions-genai/pull/516)** · Contribuí a definir cómo registrar los tokens al recuperar respuestas asíncronas.
+
+**[Google / Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model/pull/681)** · Añadí una prueba de decisión de compra cuando se desconoce el coste de envío.
 
 **[LangChain OpenWiki](https://github.com/langchain-ai/openwiki/pull/818)** · Integré los modelos de Mistral sin añadir dependencias.
 
-**[Asistente de IA en Azure](case-studies/asistente-documental.es.md)** · Desplegué un asistente documental con permisos de SharePoint y métricas de uso en Grafana.
+**[Grafana plugin-tools](https://github.com/grafana/plugin-tools/pull/2830)** · Actualicé la plantilla a Node.js 24 y [documenté la firma de commits](https://github.com/grafana/plugin-tools/pull/2841).
 
-## Demos interactivas en inglés
+<details>
+<summary>Otras contribuciones y directorios</summary>
+
+- **[OpenTelemetry #504](https://github.com/open-telemetry/semantic-conventions-conformance/pull/504)** · Adapté el servidor de pruebas para simular una respuesta aún en proceso.
+- **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046)** · Unifiqué las instrucciones de los agentes entre entornos de desarrollo.
+- **[AgentShield #123](https://github.com/affaan-m/agentshield/pull/123)** · Corregí la detección de archivos `.mcp.json` en la raíz de los proyectos.
+- **[Claude SEO #285](https://github.com/AgriciDaniel/claude-seo/pull/285)** · El mantenedor [incorporó la corrección de JSON-LD en la v2.3.0](https://github.com/AgriciDaniel/claude-seo/pull/285#issuecomment-5623681972) conservando la autoría.
+
+**Directorios** · [Grafana LLMOps Forge](https://github.com/adriannovegil/awesome-observability/pull/114) · [Claude, Inc.](https://github.com/hashgraph-online/awesome-ai-plugins/pull/1814) · [FTP Deploy MCP](https://github.com/punkpeye/awesome-mcp-servers/pull/10642)
+
+</details>
+
+## Investigación e ingeniería
+
+**[Asistente documental en Azure](case-studies/asistente-documental.es.md)** · Permisos de SharePoint y métricas de uso en Grafana desde el primer día.
+
+**[Google Agent Mesh × Hermes](https://github.com/google/agentmesh/issues/1081#issuecomment-7692827236)** · Probé un CRM simulado en dos equipos. La malla permitió la lectura y denegó la escritura.
+
+**[Anthropic Skills](https://github.com/anthropics/skills/discussions/2376)** · Publiqué una comparación de 64 consultas. La segunda configuración ganó 18 activaciones correctas y perdió 6.
+
+<details>
+<summary>Revisiones técnicas, mediciones y trabajos en curso</summary>
+
+- **[Microsoft Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit/issues/4363#issuecomment-7749200663)** · Revisé si el recurso mostrado para aprobación coincide con el que modifica el agente.
+- **[Hugging Face Transformers](https://github.com/huggingface/transformers/pull/49043#discussion_r4660684384)** · Revisé la coherencia de la caché tras una reversión parcial en la decodificación especulativa.
+- **[TencentDB Agent Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory/issues/2085#issuecomment-7677733989)** · Medí el coste en tokens de varias estructuras de memoria con 15 registros.
+- **[MCP Toolbox · OTLP](https://github.com/luk3skyw4lker/mcp-toolbox/pull/1)** · Mis pruebas del límite de 200 puntos por petición se integraron en el fork de un colaborador.
+
+### Pull requests abiertas
+
+- **[Google MCP Toolbox](https://github.com/googleapis/mcp-toolbox/pull/4851)** · El autor incluyó mis pruebas en la PR #4851 y [reconoció mi diagnóstico](https://github.com/googleapis/mcp-toolbox/pull/4855) de otro fallo en la PR #4855.
+- **[OpenTelemetry Python GenAI #1298](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298)** · Registrar el consumo en cada lectura sin volver a contar los mismos tokens.
+- **[OpenTelemetry #864](https://github.com/open-telemetry/semantic-conventions-genai/pull/864)** · Mostrar cómo contar una sola inferencia aunque se consulte varias veces.
+- **[OpenTelemetry #696](https://github.com/open-telemetry/semantic-conventions-conformance/pull/696)** · Adaptar las comprobaciones a las respuestas servidas por completo desde la caché.
+- **[vLLM #69268](https://github.com/vllm-project/vllm/pull/69268)** · Conservar las etiquetas de razonamiento literales en las respuestas de Ripple.
+
+</details>
+
+## Proyectos destacados
 
 <a href="https://alebgl77.github.io/ai-factory/docs/agent-approval.html"><picture><source media="(max-width: 640px)" srcset="assets/erp-mobile.webp"><img src="assets/erp-es.webp" width="49%" alt="AI Factory · ¿Reintentar el pedido de 1299 €?"></picture></a> <a href="https://alebgl77.github.io/VerifyLoop/challenge.html#eval"><picture><source media="(max-width: 640px)" srcset="assets/verify-mobile.webp"><img src="assets/verify-es.webp" width="49%" alt="VerifyLoop · ¿Por qué pasó la prueba?"></picture></a>
 
-- **[AI Factory](https://github.com/alebgl77/ai-factory)** · El ERP deja de responder. [¿Puedes reintentar la operación sin duplicar el pedido?](https://alebgl77.github.io/ai-factory/docs/agent-approval.html) · [Explorar la plataforma (EN)](https://alebgl77.github.io/ai-factory/?lang=en)
-- **[VerifyLoop](https://github.com/alebgl77/VerifyLoop)** · El resultado sigue en el 78 %. [Revisar un umbral de prueba modificado](https://alebgl77.github.io/VerifyLoop/challenge.html#eval) · [Seis ejemplos](https://alebgl77.github.io/VerifyLoop/)
+- **[AI Factory](https://github.com/alebgl77/ai-factory)** · Revisar las acciones propuestas por agentes y seguir los costes por modelo. [Revisar el pedido (EN)](https://alebgl77.github.io/ai-factory/docs/agent-approval.html) · [Ver la demo 3D (EN)](https://alebgl77.github.io/ai-factory/?lang=en)
+- **[VerifyLoop](https://github.com/alebgl77/VerifyLoop)** · Ejecutar las pruebas después de cada cambio y detectar si un agente ha rebajado un criterio de validación. [Revisar la prueba (EN)](https://alebgl77.github.io/VerifyLoop/challenge.html#eval) · [Seis ejemplos (EN)](https://alebgl77.github.io/VerifyLoop/)
+- **[Grafana LLMOps Forge](https://github.com/alebgl77/grafana-llmops-forge)** · Crear paneles de Grafana para comparar costes, consumo y calidad por modelo. [v2.0.5](https://github.com/alebgl77/grafana-llmops-forge/releases/tag/v2.0.5)
+- **[Claude, Inc.](https://github.com/alebgl77/claude-inc)** · Planificar un lanzamiento con varios agentes y revisar sus entregables. [Demo de lanzamiento](https://alebgl77.github.io/claude-inc/missions.html#mission=release) · [v1.5.1](https://github.com/alebgl77/claude-inc/releases/tag/v1.5.1)
+- **[OpenShadow AI](https://github.com/alebgl77/open-shadow-ai)** · Distinguir las herramientas de IA instaladas de las que tienen uso comprobado. Versión preliminar. [v0.3.0](https://github.com/alebgl77/open-shadow-ai/releases/tag/v0.3.0)
+- **[TierDecay](https://github.com/alebgl77/tierdecay)** · Usar el historial de pruebas para identificar tareas que puede resolver un modelo de menor coste. [Resultados del piloto](https://github.com/alebgl77/tierdecay/blob/main/benchmarks/pilot-v1/RESULTS.md) · [v0.5.0](https://github.com/alebgl77/tierdecay/releases/tag/v0.5.0)
 
 <details>
-<summary>Qué automatizó VerifyLoop en 18 casos de prueba</summary>
+<summary>Estudio de VerifyLoop y limitaciones</summary>
 
 En el [estudio de VerifyLoop](https://github.com/alebgl77/VerifyLoop/tree/main/study), la batería completa de pruebas detectó las 18 regresiones introducidas deliberadamente, con y sin VerifyLoop. La herramienta automatizó las 18 solicitudes de corrección. No medimos si los agentes las corrigieron.
 
 </details>
 
+## Portafolio completo
+
+[Explorar los 17 proyectos](https://alebgl77.github.io/es/#portfolio)
+
 <details>
-<summary>Más proyectos y notas técnicas</summary>
+<summary>Otros 11 proyectos, incluido AnswerLineage</summary>
 
-- **[Grafana LLMOps Forge](https://github.com/alebgl77/grafana-llmops-forge)** · Crear paneles de Grafana con las métricas disponibles para investigar cambios en el consumo y el costo por modelo. [v2.0.5](https://github.com/alebgl77/grafana-llmops-forge/releases/tag/v2.0.5)
-- **[Claude, Inc.](https://github.com/alebgl77/claude-inc)** · [Planificar un lanzamiento](https://alebgl77.github.io/claude-inc/missions.html#mission=release) con un equipo de agentes. [v1.5.1](https://github.com/alebgl77/claude-inc/releases/tag/v1.5.1)
-- **[OpenShadow AI](https://github.com/alebgl77/open-shadow-ai)** · Distinguir las herramientas de IA instaladas del uso observado. Versión preliminar. [v0.3.0](https://github.com/alebgl77/open-shadow-ai/releases/tag/v0.3.0)
-- **[TierDecay](https://github.com/alebgl77/tierdecay)** · Probar qué tareas de programación funcionan con un modelo más económico. [v0.5.0](https://github.com/alebgl77/tierdecay/releases/tag/v0.5.0)
-- **[OpenSpanGuard](https://github.com/alebgl77/openspanguard)** · Añadir resultados de evaluación a las trazas existentes. Versión preliminar.
-- **[FTP Deploy MCP](https://github.com/alebgl77/ftp-deploy-mcp)** · Revisar las transferencias previstas y exportar evidencias del despliegue. [v0.4.0](https://github.com/alebgl77/ftp-deploy-mcp/releases/tag/v0.4.0)
-- **[harnessmeter](https://github.com/alebgl77/harnessmeter)** · Estimar cuánto espacio ocupan las instrucciones en la ventana de contexto. [v0.3.0](https://github.com/alebgl77/harnessmeter/releases/tag/v0.3.0)
-
-Otras herramientas · [Generative Engine Monitor](https://github.com/alebgl77/generative-engine-monitor) · [dsh-plugin-otel-genai](https://github.com/alebgl77/dsh-plugin-otel-genai) · [awesome-ai-architect](https://github.com/alebgl77/awesome-ai-architect)
+- **[AnswerLineage](https://github.com/alebgl77/AnswerLineage)** · Prototipo para rastrear qué respuestas de agentes dependen de un dato corregido.
+- **[OpenSpanGuard](https://github.com/alebgl77/openspanguard)** · Añadir señales de evaluación a las trazas existentes. Versión preliminar. [v0.1.0](https://github.com/alebgl77/openspanguard/releases/tag/v0.1.0)
+- **[FTP Deploy MCP](https://github.com/alebgl77/ftp-deploy-mcp)** · Revisar transferencias antes de desplegar por FTP, FTPS o SFTP. [v0.4.0](https://github.com/alebgl77/ftp-deploy-mcp/releases/tag/v0.4.0)
+- **[harnessmeter](https://github.com/alebgl77/harnessmeter)** · Estimar el contexto que consumen las instrucciones del proyecto. [v0.3.0](https://github.com/alebgl77/harnessmeter/releases/tag/v0.3.0)
+- **[DeepSeek Harness · OpenTelemetry](https://github.com/alebgl77/dsh-plugin-otel-genai)** · Exportar métricas de consumo y latencia por OTLP.
+- **[Generative Engine Monitor](https://github.com/alebgl77/generative-engine-monitor)** · Medir la visibilidad de marcas en respuestas de modelos.
+- **[Awesome AI Architect](https://github.com/alebgl77/awesome-ai-architect)** · Explorar herramientas de ingeniería de IA.
+- **[Pilovo](https://github.com/alebgl77/pilovo)** · Seguir la actividad de asistentes de IA en Chrome.
+- **[Promptor](https://github.com/alebgl77/promptor)** · Refinar instrucciones con revisión humana en cada etapa.
+- **[Design MD Viewer](https://github.com/alebgl77/design-md-viewer)** · Inspeccionar estilos y componentes de diseño en el navegador.
+- **[Open FullScreenshot](https://github.com/alebgl77/open-fullscreenshot)** · Capturar páginas completas en Chrome.
 
 </details>
 
-<details>
-<summary>Otras contribuciones y propuestas en curso</summary>
-
-- **[OpenTelemetry #504](https://github.com/open-telemetry/semantic-conventions-conformance/pull/504)** · Adapté el servidor de pruebas para simular una respuesta asíncrona aún en proceso.
-- **[AgentShield #123](https://github.com/affaan-m/agentshield/pull/123)** · Corregí la detección de archivos `.mcp.json` en la raíz del proyecto.
-- **Grafana [#2830](https://github.com/grafana/plugin-tools/pull/2830) · [#2841](https://github.com/grafana/plugin-tools/pull/2841)** · Actualicé la plantilla de plugins de Grafana a Node.js 24 y documenté la firma de commits.
-- **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046)** · Documenté las rutas portátiles de los agentes en LibreChat.
-- **[Claude SEO #285](https://github.com/AgriciDaniel/claude-seo/pull/285)** · [El equipo integró la corrección de JSON-LD en la versión 2.3.0.](https://github.com/AgriciDaniel/claude-seo/pull/285#issuecomment-5623681972)
-
-### Pull requests abiertas
-
-- **[OpenTelemetry Python GenAI #1298](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298)** · Registrar los tokens en cada lectura sin contabilizarlos varias veces.
-- **[vLLM #69268](https://github.com/vllm-project/vllm/pull/69268)** · Conservar las etiquetas literales de razonamiento en las respuestas de Ripple.
-
-</details>
-
-## Trabajar conmigo
-
-Colaboro con equipos técnicos y de negocio en arquitectura, puesta en producción y formación.
+---
 
 París, Francia · Español, francés e inglés · **[Contacto](https://beguel.com/)** · [LinkedIn](https://www.linkedin.com/in/beguel/) · [Malt](https://www.malt.fr/profile/alexandrebeguel)
 
-<sub>Revisado el 16 de diciembre de 2026.</sub>
+<sub>Revisado el 17 de diciembre de 2026.</sub>
