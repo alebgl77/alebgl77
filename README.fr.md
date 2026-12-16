@@ -9,15 +9,15 @@
 
 </div>
 
-## Un assistant IA en production en deux mois environ
+## Si votre IA s’arrêtait demain, à qui manquerait-elle ?
 
-<a href="case-studies/assistant-documentaire.fr.md"><img src="assets/document-access.webp" width="21%" align="right" alt="Comment l’assistant respecte les droits SharePoint"></a>
+Je pars du travail que vos équipes devraient refaire à la main. Avec **20 ans d’expérience en informatique et en data**, j’aide les métiers et la DSI à choisir où investir dans l’IA. Puis je conçois et déploie les systèmes avec eux.
 
-**Deux collègues posent la même question. Un seul peut ouvrir une annexe confidentielle.** Si l’assistant en cite un extrait dans les deux réponses, la fuite a déjà eu lieu.
+<a href="case-studies/assistant-documentaire.fr.md"><img src="assets/document-access.webp" width="16%" align="right" alt="Assistant documentaire avec contrôle des accès"></a>
 
-J’ai animé les ateliers métiers et travaillé avec la DSI pour déployer LibreChat sur Azure. Nous avons appliqué les droits SharePoint de chaque utilisateur avant de transmettre les documents au modèle. J’ai conçu les tableaux de bord Grafana pour suivre l’adoption et la consommation de tokens par modèle.
+Chez un client, il s’agissait de trouver une réponse dans la documentation interne. En **deux mois environ**, j’ai déployé avec la DSI un assistant qui respecte les droits d’accès de chacun. La DSI pouvait suivre son adoption dès le premier jour.
 
-**[Architecture, déploiement et retour d’expérience →](case-studies/assistant-documentaire.fr.md)**
+**[Voir les choix d’architecture et le suivi de l’adoption →](case-studies/assistant-documentaire.fr.md)**
 
 ## Contributions fusionnées
 
@@ -70,7 +70,7 @@ Autres outils · [Generative Engine Monitor](https://github.com/alebgl77/generat
 
 ## Travailler ensemble
 
-J’accompagne les équipes métiers et techniques sur l’architecture, la mise en production et la formation. Mon parcours couvre 20 ans dans l’informatique, la data et l’IA.
+J’accompagne les équipes métiers et techniques sur l’architecture, la mise en production et la formation.
 
 Paris, France · Français, anglais et espagnol · **[Me contacter](https://beguel.com/)** · [LinkedIn](https://www.linkedin.com/in/beguel/) · [Malt](https://www.malt.fr/profile/alexandrebeguel)
 

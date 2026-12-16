@@ -9,15 +9,15 @@
 
 </div>
 
-## Un asistente de IA en producción en unos dos meses
+## Si mañana apagaras tu IA, ¿quién la echaría de menos?
 
-<a href="case-studies/asistente-documental.es.md"><img src="assets/document-access.webp" width="21%" align="right" alt="Cómo respeta el asistente los permisos de SharePoint"></a>
+Empiezo por las tareas que tu equipo tendría que volver a hacer a mano. Con **20 años de experiencia en tecnología y datos**, ayudo a los responsables de negocio y de TI a decidir dónde invertir en IA. Después diseño los sistemas y los pongo en producción con sus equipos.
 
-**Dos colegas hacen la misma pregunta. Solo uno tiene acceso a un anexo confidencial.** Si el asistente lo cita en ambas respuestas, la información ya se ha filtrado.
+<a href="case-studies/asistente-documental.es.md"><img src="assets/document-access.webp" width="16%" align="right" alt="Asistente documental con control de acceso"></a>
 
-Dirigí los talleres con las áreas de negocio y trabajé con TI para implementar LibreChat en Azure. Aplicamos los permisos de SharePoint de cada usuario antes de enviar los documentos al modelo. Diseñé paneles en Grafana para que TI pudiera seguir la adopción y el consumo de tokens por modelo.
+En una empresa, esa tarea consistía en buscar respuestas en la documentación interna. En **unos dos meses**, el equipo de TI y yo pusimos en producción un asistente que respeta los permisos de cada empleado. TI pudo medir su adopción desde el primer día.
 
-**[Arquitectura, despliegue y lecciones para TI →](case-studies/asistente-documental.es.md)**
+**[Cómo diseñamos el asistente y medimos su adopción →](case-studies/asistente-documental.es.md)**
 
 ## Contribuciones integradas
 
@@ -70,7 +70,7 @@ Otras herramientas · [Generative Engine Monitor](https://github.com/alebgl77/ge
 
 ## Trabajar conmigo
 
-Colaboro con equipos técnicos y de negocio en arquitectura, puesta en producción y formación. Tengo 20 años de experiencia en tecnología, datos e IA.
+Colaboro con equipos técnicos y de negocio en arquitectura, puesta en producción y formación.
 
 París, Francia · Español, francés e inglés · **[Contacto](https://beguel.com/)** · [LinkedIn](https://www.linkedin.com/in/beguel/) · [Malt](https://www.malt.fr/profile/alexandrebeguel)
 

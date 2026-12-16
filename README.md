@@ -9,15 +9,15 @@
 
 </div>
 
-## From workshops to a live AI assistant in about two months
+## If you turned off your AI tomorrow, who would miss it?
 
-<a href="case-studies/document-assistant.md"><img src="assets/document-access.webp" width="21%" align="right" alt="How the assistant respects SharePoint permissions"></a>
+I start with the work people would have to do by hand. I draw on **20 years in IT and data** to help business and technology leaders decide where AI is worth the investment. Then I build and deploy it with their teams.
 
-**Two colleagues ask the same question. Only one can open a confidential appendix.** If the assistant quotes it in both answers, the information has already leaked.
+<a href="case-studies/document-assistant.md"><img src="assets/document-access.webp" width="16%" align="right" alt="A document assistant with access controls"></a>
 
-I led the business workshops and worked with IT to deploy LibreChat on Azure. We applied each employee’s SharePoint permissions before documents reached the model. I designed Grafana dashboards so IT could track adoption and token usage by model.
+For one client, that meant searching internal documents for answers. In **about two months**, I worked with IT to launch an assistant that respects each employee’s access rights. IT could track adoption from day one.
 
-**[Architecture, rollout and lessons for IT →](case-studies/document-assistant.md)**
+**[How we designed the assistant and tracked adoption →](case-studies/document-assistant.md)**
 
 ## Merged contributions
 
@@ -70,7 +70,7 @@ Other tools · [Generative Engine Monitor](https://github.com/alebgl77/generativ
 
 ## Work with me
 
-I work with business and engineering teams on architecture, implementation and training. My background spans 20 years in IT, data and AI.
+I work with business and engineering teams on architecture, implementation and training.
 
 Paris, France · English, French and Spanish · **[Contact](https://beguel.com/)** · [LinkedIn](https://www.linkedin.com/in/beguel/) · [Malt](https://www.malt.fr/profile/alexandrebeguel)
 
