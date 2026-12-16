@@ -31,6 +31,6 @@ J’ai conçu les tableaux de bord pour répondre à une question concrète. Si 
 
 En rapprochant l’adoption, la répartition des modèles et les volumes de tokens, la DSI peut cibler son analyse avant de modifier l’offre de modèles ou de renforcer la formation. Pour traduire les volumes en euros, il faut ensuite appliquer les tarifs d’entrée et de sortie du contrat.
 
-**Résultat livré** — En deux mois environ, les équipes sont passées des ateliers à un service documentaire en production, avec connexion d’entreprise, recherche soumise aux droits existants et suivi par la DSI. Le déploiement visait environ 500 collaborateurs.
+**Résultat livré** — En deux mois environ, les équipes sont passées des ateliers à un service documentaire en production, avec connexion d’entreprise, recherche soumise aux droits existants et suivi par la DSI.
 
 [Retour au profil GitHub](../README.fr.md) · [Portfolio technique](https://alebgl77.github.io/fr/) · [Échanger sur un projet](https://beguel.com/)

@@ -31,6 +31,6 @@ I designed the dashboards around a practical question. If token consumption rise
 
 Looking at adoption, model mix and token volumes together gives IT a starting point for deciding whether to revisit model choices or provide more training. Turning those volumes into a cost estimate requires the contract’s input and output rates.
 
-**Delivered outcome** — In about two months, the teams went from workshops to a production document assistant with corporate sign-in, permission-aware retrieval and usage reporting for IT. About 500 employees were in scope for the rollout.
+**Delivered outcome** — In about two months, the teams went from workshops to a production document assistant with corporate sign-in, permission-aware retrieval and usage reporting for IT.
 
 [GitHub profile](../README.md) · [Technical portfolio](https://alebgl77.github.io/) · [Discuss a project](https://beguel.com/)

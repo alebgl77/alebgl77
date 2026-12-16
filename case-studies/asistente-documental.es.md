@@ -31,6 +31,6 @@ Diseñé los paneles en torno a una pregunta concreta. Si aumenta el consumo de 
 
 Al comparar la adopción, la distribución por modelo y los volúmenes de tokens, TI puede decidir qué investigar antes de ajustar la oferta de modelos o reforzar la capacitación. Para estimar el costo hay que aplicar las tarifas de entrada y salida del contrato.
 
-**Resultado** — En unos dos meses, los equipos pasaron de los talleres a un asistente documental en producción con acceso corporativo, consultas sujetas a los permisos existentes e informes de uso para TI. El despliegue contemplaba a unos 500 colaboradores.
+**Resultado** — En unos dos meses, los equipos pasaron de los talleres a un asistente documental en producción con acceso corporativo, consultas sujetas a los permisos existentes e informes de uso para TI.
 
 [Perfil de GitHub](../README.es.md) · [Portafolio técnico](https://alebgl77.github.io/es/) · [Hablemos de tu proyecto](https://beguel.com/)

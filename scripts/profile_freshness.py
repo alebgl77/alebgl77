@@ -31,7 +31,7 @@ PULLS = {
     "open-telemetry/semantic-conventions-conformance/pull/504": "merged",
     "affaan-m/agentshield/pull/123": "merged",
     "AgriciDaniel/claude-seo/pull/285": "closed",
-    OTEL + "833": "open",
+    "open-telemetry/opentelemetry-python-genai/pull/1298": "open",
     "vllm-project/vllm/pull/69268": "open",
 }
 # GitHub release list order, including previews. A new release triggers
@@ -41,7 +41,7 @@ RELEASES = {
     "ai-factory": ("v1.2.1", False),
     "grafana-llmops-forge": ("v2.0.5", False),
     "open-shadow-ai": ("v0.3.0", True),
-    "ftp-deploy-mcp": ("v0.3.2", False),
+    "ftp-deploy-mcp": ("v0.4.0", False),
     "openspanguard": ("v0.1.0", True),
     "tierdecay": ("v0.5.0", False),
     "claude-inc": ("v1.5.1", False),
