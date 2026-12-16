@@ -13,11 +13,11 @@
 
 Je pars du travail que vos équipes devraient refaire à la main. Avec **20 ans d’expérience en informatique et en data**, j’aide les métiers et la DSI à choisir où investir dans l’IA. Puis je conçois et déploie les systèmes avec eux.
 
-<a href="case-studies/assistant-documentaire.fr.md"><img src="assets/document-access.webp" width="16%" align="right" alt="Assistant documentaire avec contrôle des accès"></a>
+<a href="case-studies/assistant-documentaire.fr.md"><img src="assets/document-access.webp" width="92" align="right" alt="Assistant documentaire avec contrôle des accès"></a>
 
 Chez un client, il s’agissait de trouver une réponse dans la documentation interne. En **deux mois environ**, j’ai déployé avec la DSI un assistant qui respecte les droits d’accès de chacun. La DSI pouvait suivre son adoption dès le premier jour.
 
-**[Voir les choix d’architecture et le suivi de l’adoption →](case-studies/assistant-documentaire.fr.md)**
+**[Architecture et suivi de l’adoption →](case-studies/assistant-documentaire.fr.md)**
 
 ## Contributions fusionnées
 

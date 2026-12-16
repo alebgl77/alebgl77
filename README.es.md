@@ -13,11 +13,11 @@
 
 Empiezo por las tareas que tu equipo tendría que volver a hacer a mano. Con **20 años de experiencia en tecnología y datos**, ayudo a los responsables de negocio y de TI a decidir dónde invertir en IA. Después diseño los sistemas y los pongo en producción con sus equipos.
 
-<a href="case-studies/asistente-documental.es.md"><img src="assets/document-access.webp" width="16%" align="right" alt="Asistente documental con control de acceso"></a>
+<a href="case-studies/asistente-documental.es.md"><img src="assets/document-access.webp" width="92" align="right" alt="Asistente documental con control de acceso"></a>
 
 En una empresa, esa tarea consistía en buscar respuestas en la documentación interna. En **unos dos meses**, el equipo de TI y yo pusimos en producción un asistente que respeta los permisos de cada empleado. TI pudo medir su adopción desde el primer día.
 
-**[Cómo diseñamos el asistente y medimos su adopción →](case-studies/asistente-documental.es.md)**
+**[Arquitectura y adopción →](case-studies/asistente-documental.es.md)**
 
 ## Contribuciones integradas
 

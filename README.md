@@ -13,11 +13,11 @@
 
 I start with the work people would have to do by hand. I draw on **20 years in IT and data** to help business and technology leaders decide where AI is worth the investment. Then I build and deploy it with their teams.
 
-<a href="case-studies/document-assistant.md"><img src="assets/document-access.webp" width="16%" align="right" alt="A document assistant with access controls"></a>
+<a href="case-studies/document-assistant.md"><img src="assets/document-access.webp" width="92" align="right" alt="A document assistant with access controls"></a>
 
 For one client, that meant searching internal documents for answers. In **about two months**, I worked with IT to launch an assistant that respects each employee’s access rights. IT could track adoption from day one.
 
-**[How we designed the assistant and tracked adoption →](case-studies/document-assistant.md)**
+**[Architecture and adoption metrics →](case-studies/document-assistant.md)**
 
 ## Merged contributions
 
