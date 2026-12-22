@@ -25,6 +25,7 @@
 <summary>Otras contribuciones y directorios</summary>
 
 - **[OpenTelemetry #504](https://github.com/open-telemetry/semantic-conventions-conformance/pull/504)** · Adapté el servidor de pruebas para simular una respuesta aún en proceso.
+- **[OpenTelemetry #864](https://github.com/open-telemetry/semantic-conventions-genai/pull/864)** · Mostré cómo contar una sola inferencia aunque se consulte varias veces.
 - **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046)** · Unifiqué las instrucciones de los agentes entre entornos de desarrollo.
 - **[AgentShield #123](https://github.com/affaan-m/agentshield/pull/123)** · Corregí la detección de archivos `.mcp.json` en la raíz de los proyectos.
 - **[Claude SEO #285](https://github.com/AgriciDaniel/claude-seo/pull/285)** · El mantenedor [incorporó la corrección de JSON-LD en la v2.3.0](https://github.com/AgriciDaniel/claude-seo/pull/285#issuecomment-5623681972) conservando la autoría.
@@ -53,7 +54,6 @@
 
 - **[Google MCP Toolbox](https://github.com/googleapis/mcp-toolbox/pull/4851)** · El autor incluyó mis pruebas en la PR #4851 y [reconoció mi diagnóstico](https://github.com/googleapis/mcp-toolbox/pull/4855) de otro fallo en la PR #4855.
 - **[OpenTelemetry Python GenAI #1298](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298)** · Registrar el consumo en cada lectura sin volver a contar los mismos tokens.
-- **[OpenTelemetry #864](https://github.com/open-telemetry/semantic-conventions-genai/pull/864)** · Mostrar cómo contar una sola inferencia aunque se consulte varias veces.
 - **[OpenTelemetry #696](https://github.com/open-telemetry/semantic-conventions-conformance/pull/696)** · Adaptar las comprobaciones a las respuestas servidas por completo desde la caché.
 - **[vLLM #69268](https://github.com/vllm-project/vllm/pull/69268)** · Conservar las etiquetas de razonamiento literales en las respuestas de Ripple.
 
@@ -68,7 +68,7 @@
 - **[Grafana LLMOps Forge](https://github.com/alebgl77/grafana-llmops-forge)** · Crear paneles de Grafana para comparar costes, consumo y calidad por modelo. [v2.0.5](https://github.com/alebgl77/grafana-llmops-forge/releases/tag/v2.0.5)
 - **[Claude, Inc.](https://github.com/alebgl77/claude-inc)** · Planificar un lanzamiento con varios agentes y revisar sus entregables. [Demo de lanzamiento](https://alebgl77.github.io/claude-inc/missions.html#mission=release) · [v1.5.1](https://github.com/alebgl77/claude-inc/releases/tag/v1.5.1)
 - **[OpenShadow AI](https://github.com/alebgl77/open-shadow-ai)** · Distinguir las herramientas de IA instaladas de las que tienen uso comprobado. Versión preliminar. [v0.3.0](https://github.com/alebgl77/open-shadow-ai/releases/tag/v0.3.0)
-- **[TierDecay](https://github.com/alebgl77/tierdecay)** · Usar el historial de pruebas para identificar tareas que puede resolver un modelo de menor coste. [Resultados del piloto](https://github.com/alebgl77/tierdecay/blob/main/benchmarks/pilot-v1/RESULTS.md) · [v0.5.0](https://github.com/alebgl77/tierdecay/releases/tag/v0.5.0)
+- **[TierDecay](https://github.com/alebgl77/tierdecay)** · Usar el historial de pruebas para identificar tareas que puede resolver un modelo de menor coste. [Resultados del piloto](https://github.com/alebgl77/tierdecay/blob/main/benchmarks/pilot-v1/RESULTS.md) · [v0.5.1](https://github.com/alebgl77/tierdecay/releases/tag/v0.5.1)
 
 <details>
 <summary>Estudio de VerifyLoop y limitaciones</summary>
@@ -87,7 +87,7 @@ En el [estudio de VerifyLoop](https://github.com/alebgl77/VerifyLoop/tree/main/s
 - **[AnswerLineage](https://github.com/alebgl77/AnswerLineage)** · Prototipo para rastrear qué respuestas de agentes dependen de un dato corregido.
 - **[OpenSpanGuard](https://github.com/alebgl77/openspanguard)** · Añadir señales de evaluación a las trazas existentes. Versión preliminar. [v0.1.0](https://github.com/alebgl77/openspanguard/releases/tag/v0.1.0)
 - **[FTP Deploy MCP](https://github.com/alebgl77/ftp-deploy-mcp)** · Revisar transferencias antes de desplegar por FTP, FTPS o SFTP. [v0.4.0](https://github.com/alebgl77/ftp-deploy-mcp/releases/tag/v0.4.0)
-- **[harnessmeter](https://github.com/alebgl77/harnessmeter)** · Estimar el contexto que consumen las instrucciones del proyecto. [v0.3.0](https://github.com/alebgl77/harnessmeter/releases/tag/v0.3.0)
+- **[harnessmeter](https://github.com/alebgl77/harnessmeter)** · Estimar el contexto que consumen las instrucciones del proyecto. [v0.4.0](https://github.com/alebgl77/harnessmeter/releases/tag/v0.4.0)
 - **[DeepSeek Harness · OpenTelemetry](https://github.com/alebgl77/dsh-plugin-otel-genai)** · Exportar métricas de consumo y latencia por OTLP.
 - **[Generative Engine Monitor](https://github.com/alebgl77/generative-engine-monitor)** · Medir la visibilidad de marcas en respuestas de modelos.
 - **[Awesome AI Architect](https://github.com/alebgl77/awesome-ai-architect)** · Explorar herramientas de ingeniería de IA.
@@ -102,4 +102,4 @@ En el [estudio de VerifyLoop](https://github.com/alebgl77/VerifyLoop/tree/main/s
 
 París, Francia · Español, francés e inglés · **[Contacto](https://beguel.com/)** · [LinkedIn](https://www.linkedin.com/in/beguel/) · [Malt](https://www.malt.fr/profile/alexandrebeguel)
 
-<sub>Revisado el 17 de diciembre de 2026.</sub>
+<sub>Revisado el 22 de diciembre de 2026.</sub>

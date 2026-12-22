@@ -30,7 +30,7 @@ PULLS = {
     "LibreChat-AI/LibreChat/pull/15046": "merged",
     "open-telemetry/semantic-conventions-conformance/pull/504": "merged",
     "affaan-m/agentshield/pull/123": "merged",
-    "open-telemetry/semantic-conventions-genai/pull/864": "open",
+    "open-telemetry/semantic-conventions-genai/pull/864": "merged",
     "open-telemetry/semantic-conventions-conformance/pull/696": "open",
     "luk3skyw4lker/mcp-toolbox/pull/1": "merged",
     "google/elephant-goldfish-model/pull/681": "merged",
@@ -47,15 +47,17 @@ PULLS = {
 # review even when the site only describes a pilot or study, not its tag.
 RELEASES = {
     "VerifyLoop": ("study-01", False),
-    "ai-factory": ("v1.2.1", False),
+    "ai-factory": ("v1.3.0", False),
     "grafana-llmops-forge": ("v2.0.5", False),
-    "open-shadow-ai": ("v0.3.0", True),
+    "open-shadow-ai": ("community-linux-bc8103a934ad-preview.1", True),
     "ftp-deploy-mcp": ("v0.4.0", False),
     "openspanguard": ("v0.1.0", True),
-    "tierdecay": ("v0.5.0", False),
+    "tierdecay": ("v0.5.1", False),
     "claude-inc": ("v1.5.1", False),
-    "harnessmeter": ("v0.3.0", False),
+    "harnessmeter": ("v0.4.0", False),
 }
+# The Linux kit has its own tag. The profile links to the application it ships.
+DISPLAYED_RELEASES = {"open-shadow-ai": ("v0.3.0", True)}
 OTHER_PROJECTS = {
     "AnswerLineage",
     "dsh-plugin-otel-genai",
@@ -176,11 +178,10 @@ def check_document(name, source, locale):
 
     # Validate only versions explicitly displayed in each format.
     skip = {"VerifyLoop", "ai-factory", "openspanguard"}
-    if is_site:
-        skip.add("tierdecay")
-    for repo, (tag, _) in RELEASES.items():
+    for repo, release in RELEASES.items():
         if repo in skip or USER + repo not in links:
             continue
+        tag, _ = DISPLAYED_RELEASES.get(repo, release)
         block = next((line for line in source.splitlines() if USER + repo in line), "")
         if is_site:
             block = source.split('href="' + USER + repo + '"', 1)[-1]
@@ -206,6 +207,10 @@ def remote_checks(get):
         actual = (release["tag_name"], release["prerelease"]) if release else None
         if actual != expected:
             yield f"{USER}{repo}/releases — reviewed vs live (tag, prerelease) {expected} → {actual}. Review all six documents and the baseline."
+        if repo in DISPLAYED_RELEASES:
+            displayed = DISPLAYED_RELEASES[repo]
+            if not any((r["tag_name"], r["prerelease"]) == displayed for r in items if not r["draft"]):
+                yield f"{USER}{repo}/releases — check the displayed application release {displayed}."
 
 
 def audit(get=fetch):

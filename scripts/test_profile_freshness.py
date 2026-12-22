@@ -78,6 +78,16 @@ class FreshnessTests(unittest.TestCase):
         self.assertIn("merged", errors[0])
         self.assertIn("prerelease", errors[1])
 
+    @patch.dict(p.PULLS, {}, clear=True)
+    @patch.dict(p.RELEASES, {"open-shadow-ai": ("kit", True)}, clear=True)
+    def test_linux_kit_and_displayed_application_are_checked_separately(self):
+        kit = {"draft": False, "tag_name": "kit", "prerelease": True}
+        app = {"draft": False, "tag_name": "v0.3.0", "prerelease": True}
+        self.assertEqual(list(p.remote_checks(lambda _: [kit, app])), [])
+        self.assertIn("application", next(p.remote_checks(lambda _: [kit])))
+        self.assertIn("application", next(p.remote_checks(lambda _: [kit, dict(app, prerelease=False)])))
+        self.assertIn("kit", next(p.remote_checks(lambda _: [app])))
+
     @patch("profile_freshness.time.sleep")
     @patch("profile_freshness.urlopen")
     def test_rate_limit_has_a_bounded_retry(self, get, sleep):
