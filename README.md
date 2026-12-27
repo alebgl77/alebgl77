@@ -9,24 +9,24 @@
 
 </div>
 
-**20 years in IT and data.** I advise technology leaders on AI architecture and build production systems with their teams.
+**20 years in IT and data.** I help CTOs and engineering teams put AI agents into production and track what they access, what they change and what they cost.
 
-## Selected open source contributions
+## Merged contributions
 
-**[OpenTelemetry GenAI](https://github.com/open-telemetry/semantic-conventions-genai/pull/516)** · Helped define how to record token usage on retrieval and [implemented it in Python](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298) without double counting in metrics.
+**[OpenTelemetry GenAI](https://github.com/open-telemetry/semantic-conventions-genai/pull/516)** · I [implemented the convention in Python](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298). Each fetch records available token counts on its span without adding them to the metrics. The [polling example](https://github.com/open-telemetry/semantic-conventions-genai/pull/864) measures [inference time](https://github.com/open-telemetry/semantic-conventions-genai/pull/900) separately from each read.
 
-**[Google / Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model/pull/681)** · Tested how a purchasing agent handles an unknown shipping cost.
+**[Google Agent Mesh](https://github.com/google/agentmesh/pull/1123)** · Can a read-only agent update a CRM contact by calling a hidden tool directly? My test verifies both the logged denial and the unchanged record. [Separate test on two hosts](https://github.com/google/agentmesh/issues/1081#issuecomment-7692827236) with a simulated CRM and no model.
 
-**[LangChain OpenWiki](https://github.com/langchain-ai/openwiki/pull/818)** · Added Mistral models without introducing a new dependency.
+**[OpenTelemetry conformance](https://github.com/open-telemetry/semantic-conventions-conformance/pull/696)** · I fixed a check that flagged missing token counts when a cache served the entire response. A prompt cache hit still requires token counts.
 
-**[Grafana plugin-tools](https://github.com/grafana/plugin-tools/pull/2830)** · Updated the plugin template to Node.js 24 and [documented commit signing](https://github.com/grafana/plugin-tools/pull/2841).
+**[Google · Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model/pull/681)** · Can a $99 keyboard ship within a $100 budget? I added a review case that requires a shipping quote before the agent can proceed.
 
 <details>
 <summary>Additional contributions and directory listings</summary>
 
+- **[LangChain OpenWiki](https://github.com/langchain-ai/openwiki/pull/818)** · Added Mistral models without introducing a new dependency.
+- **[Grafana plugin-tools](https://github.com/grafana/plugin-tools/pull/2830)** · Updated the plugin template to Node.js 24 and [documented commit signing](https://github.com/grafana/plugin-tools/pull/2841).
 - **[OpenTelemetry #504](https://github.com/open-telemetry/semantic-conventions-conformance/pull/504)** · Updated the test server to simulate a background response still in progress.
-- **[OpenTelemetry #864](https://github.com/open-telemetry/semantic-conventions-genai/pull/864)** · Showed how to count one background inference across repeated reads. The [reference example](https://github.com/open-telemetry/semantic-conventions-genai/pull/900) times the full inference separately from each read.
-- **[OpenTelemetry #696](https://github.com/open-telemetry/semantic-conventions-conformance/pull/696)** · Fixed a conformance check that flagged missing token counts when the entire response came from cache.
 - **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046)** · Made agent instructions portable across development environments.
 - **[AgentShield #123](https://github.com/affaan-m/agentshield/pull/123)** · Fixed detection of project-level `.mcp.json` files.
 - **[Claude SEO #285](https://github.com/AgriciDaniel/claude-seo/pull/285)** · The maintainer [incorporated the JSON-LD fix into v2.3.0](https://github.com/AgriciDaniel/claude-seo/pull/285#issuecomment-5623681972) with author credit.
@@ -39,7 +39,7 @@
 
 **[Document assistant on Azure](case-studies/document-assistant.md)** · Deployed with SharePoint permissions and usage tracking in Grafana.
 
-**[Google Agent Mesh × Hermes](https://github.com/google/agentmesh/issues/1081#issuecomment-7692827236)** · Tested a simulated CRM across two hosts. The read succeeded and the mesh denied the write. The [local example](https://github.com/google/agentmesh/pull/1123) checks that the contact stayed unchanged after the denied write.
+**[DeepSeek Harness plugin](https://github.com/alebgl77/dsh-plugin-otel-genai)** · My plugin exports token counts and step duration by model and provider over OTLP. Prompts, replies and tool arguments stay out of the metrics. [Community plugin directory](https://github.com/dshworks/awesome-dsh-plugins/blob/c04680aaaa2eb47dbeb9e035e5d9b230d8b02ecc/lists/usage-cost.md#L2171).
 
 **[Anthropic Skills](https://github.com/anthropics/skills/discussions/2376)** · I tested 64 requests in two configurations. [Some traces ended early](https://github.com/anthropics/skills/discussions/2376#discussioncomment-20748186), so the logs cannot establish which configuration works better.
 
@@ -101,4 +101,4 @@ In the [VerifyLoop study](https://github.com/alebgl77/VerifyLoop/tree/main/study
 
 Paris, France · English, French and Spanish · **[Contact](https://beguel.com/)** · [LinkedIn](https://www.linkedin.com/in/beguel/) · [Malt](https://www.malt.fr/profile/alexandrebeguel)
 
-<sub>Reviewed on 27 December 2026.</sub>
+<sub>Reviewed on 28 December 2026.</sub>
