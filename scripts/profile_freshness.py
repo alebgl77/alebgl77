@@ -24,6 +24,8 @@ PROFILE = USER + "alebgl77/blob/main/"
 OTEL = "open-telemetry/semantic-conventions-genai/pull/"
 PULLS = {
     OTEL + "516": "merged",
+    OTEL + "900": "merged",
+    "google/agentmesh/pull/1123": "merged",
     "grafana/plugin-tools/pull/2830": "merged",
     "grafana/plugin-tools/pull/2841": "merged",
     "langchain-ai/openwiki/pull/818": "merged",
@@ -31,7 +33,7 @@ PULLS = {
     "open-telemetry/semantic-conventions-conformance/pull/504": "merged",
     "affaan-m/agentshield/pull/123": "merged",
     "open-telemetry/semantic-conventions-genai/pull/864": "merged",
-    "open-telemetry/semantic-conventions-conformance/pull/696": "open",
+    "open-telemetry/semantic-conventions-conformance/pull/696": "merged",
     "luk3skyw4lker/mcp-toolbox/pull/1": "merged",
     "google/elephant-goldfish-model/pull/681": "merged",
     "hashgraph-online/awesome-ai-plugins/pull/1814": "merged",
@@ -40,7 +42,7 @@ PULLS = {
     "googleapis/mcp-toolbox/pull/4851": "open",
     "googleapis/mcp-toolbox/pull/4855": "open",
     "AgriciDaniel/claude-seo/pull/285": "closed",
-    "open-telemetry/opentelemetry-python-genai/pull/1298": "open",
+    "open-telemetry/opentelemetry-python-genai/pull/1298": "merged",
     "vllm-project/vllm/pull/69268": "open",
 }
 # GitHub release list order, including previews. A new release triggers
