@@ -13,7 +13,7 @@
 
 ## Selected open source contributions
 
-**[OpenTelemetry GenAI](https://github.com/open-telemetry/semantic-conventions-genai/pull/516)** · Helped define how to record token usage when retrieving asynchronous responses.
+**[OpenTelemetry GenAI](https://github.com/open-telemetry/semantic-conventions-genai/pull/516)** · Helped define how to record token usage on retrieval and [implemented it in Python](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298) without double counting in metrics.
 
 **[Google / Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model/pull/681)** · Tested how a purchasing agent handles an unknown shipping cost.
 
@@ -25,7 +25,8 @@
 <summary>Additional contributions and directory listings</summary>
 
 - **[OpenTelemetry #504](https://github.com/open-telemetry/semantic-conventions-conformance/pull/504)** · Updated the test server to simulate a background response still in progress.
-- **[OpenTelemetry #864](https://github.com/open-telemetry/semantic-conventions-genai/pull/864)** · Showed how to count one background inference across repeated reads.
+- **[OpenTelemetry #864](https://github.com/open-telemetry/semantic-conventions-genai/pull/864)** · Showed how to count one background inference across repeated reads. The [reference example](https://github.com/open-telemetry/semantic-conventions-genai/pull/900) times the full inference separately from each read.
+- **[OpenTelemetry #696](https://github.com/open-telemetry/semantic-conventions-conformance/pull/696)** · Fixed a conformance check that flagged missing token counts when the entire response came from cache.
 - **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046)** · Made agent instructions portable across development environments.
 - **[AgentShield #123](https://github.com/affaan-m/agentshield/pull/123)** · Fixed detection of project-level `.mcp.json` files.
 - **[Claude SEO #285](https://github.com/AgriciDaniel/claude-seo/pull/285)** · The maintainer [incorporated the JSON-LD fix into v2.3.0](https://github.com/AgriciDaniel/claude-seo/pull/285#issuecomment-5623681972) with author credit.
@@ -38,9 +39,9 @@
 
 **[Document assistant on Azure](case-studies/document-assistant.md)** · Deployed with SharePoint permissions and usage tracking in Grafana.
 
-**[Google Agent Mesh × Hermes](https://github.com/google/agentmesh/issues/1081#issuecomment-7692827236)** · Tested a remote CRM on two hosts. The read succeeded and the mesh denied the write.
+**[Google Agent Mesh × Hermes](https://github.com/google/agentmesh/issues/1081#issuecomment-7692827236)** · Tested a simulated CRM across two hosts. The read succeeded and the mesh denied the write. The [local example](https://github.com/google/agentmesh/pull/1123) checks that the contact stayed unchanged after the denied write.
 
-**[Anthropic Skills](https://github.com/anthropics/skills/discussions/2376)** · Published a comparison of 64 paired prompts. The second configuration gained 18 matches and lost 6.
+**[Anthropic Skills](https://github.com/anthropics/skills/discussions/2376)** · I tested 64 requests in two configurations. [Some traces ended early](https://github.com/anthropics/skills/discussions/2376#discussioncomment-20748186), so the logs cannot establish which configuration works better.
 
 <details>
 <summary>Technical reviews, benchmarks and work in progress</summary>
@@ -53,8 +54,6 @@
 ### Open pull requests
 
 - **[Google MCP Toolbox](https://github.com/googleapis/mcp-toolbox/pull/4851)** · My tests are included in #4851. The author also [credited me for diagnosing a flaky test](https://github.com/googleapis/mcp-toolbox/pull/4855) in #4855.
-- **[OpenTelemetry Python GenAI #1298](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298)** · Record usage on fetch spans without counting the same tokens again.
-- **[OpenTelemetry #696](https://github.com/open-telemetry/semantic-conventions-conformance/pull/696)** · Handle missing usage data when the cache serves a complete response.
 - **[vLLM #69268](https://github.com/vllm-project/vllm/pull/69268)** · Preserve literal reasoning tags in Ripple answers.
 
 </details>
@@ -102,4 +101,4 @@ In the [VerifyLoop study](https://github.com/alebgl77/VerifyLoop/tree/main/study
 
 Paris, France · English, French and Spanish · **[Contact](https://beguel.com/)** · [LinkedIn](https://www.linkedin.com/in/beguel/) · [Malt](https://www.malt.fr/profile/alexandrebeguel)
 
-<sub>Reviewed on 22 December 2026.</sub>
+<sub>Reviewed on 27 December 2026.</sub>

@@ -13,7 +13,7 @@
 
 ## Contribuciones de código abierto
 
-**[OpenTelemetry GenAI](https://github.com/open-telemetry/semantic-conventions-genai/pull/516)** · Contribuí a definir cómo registrar los tokens al recuperar respuestas asíncronas.
+**[OpenTelemetry GenAI](https://github.com/open-telemetry/semantic-conventions-genai/pull/516)** · Contribuí a definir cómo registrar los tokens al recuperar una respuesta y [lo implementé en Python](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298) sin contarlos dos veces en las métricas.
 
 **[Google / Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model/pull/681)** · Añadí una prueba de decisión de compra cuando se desconoce el coste de envío.
 
@@ -25,7 +25,8 @@
 <summary>Otras contribuciones y directorios</summary>
 
 - **[OpenTelemetry #504](https://github.com/open-telemetry/semantic-conventions-conformance/pull/504)** · Adapté el servidor de pruebas para simular una respuesta aún en proceso.
-- **[OpenTelemetry #864](https://github.com/open-telemetry/semantic-conventions-genai/pull/864)** · Mostré cómo contar una sola inferencia aunque se consulte varias veces.
+- **[OpenTelemetry #864](https://github.com/open-telemetry/semantic-conventions-genai/pull/864)** · Mostré cómo contar una sola inferencia aunque se consulte varias veces. El [ejemplo de referencia](https://github.com/open-telemetry/semantic-conventions-genai/pull/900) mide por separado la duración de la inferencia y la de cada consulta.
+- **[OpenTelemetry #696](https://github.com/open-telemetry/semantic-conventions-conformance/pull/696)** · Corregí una comprobación que exigía un recuento de tokens incluso cuando la caché devolvía la respuesta completa.
 - **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046)** · Unifiqué las instrucciones de los agentes entre entornos de desarrollo.
 - **[AgentShield #123](https://github.com/affaan-m/agentshield/pull/123)** · Corregí la detección de archivos `.mcp.json` en la raíz de los proyectos.
 - **[Claude SEO #285](https://github.com/AgriciDaniel/claude-seo/pull/285)** · El mantenedor [incorporó la corrección de JSON-LD en la v2.3.0](https://github.com/AgriciDaniel/claude-seo/pull/285#issuecomment-5623681972) conservando la autoría.
@@ -38,9 +39,9 @@
 
 **[Asistente documental en Azure](case-studies/asistente-documental.es.md)** · Permisos de SharePoint y métricas de uso en Grafana desde el primer día.
 
-**[Google Agent Mesh × Hermes](https://github.com/google/agentmesh/issues/1081#issuecomment-7692827236)** · Probé un CRM simulado en dos equipos. La malla permitió la lectura y denegó la escritura.
+**[Google Agent Mesh × Hermes](https://github.com/google/agentmesh/issues/1081#issuecomment-7692827236)** · Probé un CRM simulado en dos equipos. La malla permitió la lectura y denegó la escritura. El [ejemplo local](https://github.com/google/agentmesh/pull/1123) comprueba que el contacto no cambió tras el rechazo.
 
-**[Anthropic Skills](https://github.com/anthropics/skills/discussions/2376)** · Publiqué una comparación de 64 consultas. La segunda configuración ganó 18 activaciones correctas y perdió 6.
+**[Anthropic Skills](https://github.com/anthropics/skills/discussions/2376)** · Probé 64 solicitudes en dos configuraciones. [Algunas trazas se cortaron antes de tiempo](https://github.com/anthropics/skills/discussions/2376#discussioncomment-20748186), por lo que los registros no permiten saber cuál funciona mejor.
 
 <details>
 <summary>Revisiones técnicas, mediciones y trabajos en curso</summary>
@@ -53,8 +54,6 @@
 ### Pull requests abiertas
 
 - **[Google MCP Toolbox](https://github.com/googleapis/mcp-toolbox/pull/4851)** · El autor incluyó mis pruebas en la PR #4851 y [reconoció mi diagnóstico](https://github.com/googleapis/mcp-toolbox/pull/4855) de otro fallo en la PR #4855.
-- **[OpenTelemetry Python GenAI #1298](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298)** · Registrar el consumo en cada lectura sin volver a contar los mismos tokens.
-- **[OpenTelemetry #696](https://github.com/open-telemetry/semantic-conventions-conformance/pull/696)** · Adaptar las comprobaciones a las respuestas servidas por completo desde la caché.
 - **[vLLM #69268](https://github.com/vllm-project/vllm/pull/69268)** · Conservar las etiquetas de razonamiento literales en las respuestas de Ripple.
 
 </details>
@@ -102,4 +101,4 @@ En el [estudio de VerifyLoop](https://github.com/alebgl77/VerifyLoop/tree/main/s
 
 París, Francia · Español, francés e inglés · **[Contacto](https://beguel.com/)** · [LinkedIn](https://www.linkedin.com/in/beguel/) · [Malt](https://www.malt.fr/profile/alexandrebeguel)
 
-<sub>Revisado el 22 de diciembre de 2026.</sub>
+<sub>Revisado el 27 de diciembre de 2026.</sub>
