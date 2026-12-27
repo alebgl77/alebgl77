@@ -9,24 +9,24 @@
 
 </div>
 
-**20 años de experiencia en tecnología y datos.** Asesoro a los responsables de TI en decisiones de arquitectura y despliego sistemas de IA con sus equipos.
+**20 años de experiencia en tecnología y datos.** Ayudo a los responsables de TI y a sus equipos a poner agentes de IA en producción y a controlar a qué datos acceden, qué cambian y cuánto cuestan.
 
-## Contribuciones de código abierto
+## Contribuciones integradas
 
-**[OpenTelemetry GenAI](https://github.com/open-telemetry/semantic-conventions-genai/pull/516)** · Contribuí a definir cómo registrar los tokens al recuperar una respuesta y [lo implementé en Python](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298) sin contarlos dos veces en las métricas.
+**[OpenTelemetry GenAI](https://github.com/open-telemetry/semantic-conventions-genai/pull/516)** · [Implementé la convención en Python](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298). Cada consulta registra los conteos de tokens disponibles en su traza sin sumarlos a las métricas. El [ejemplo de consultas periódicas](https://github.com/open-telemetry/semantic-conventions-genai/pull/864) separa [la duración de la inferencia](https://github.com/open-telemetry/semantic-conventions-genai/pull/900) del tiempo que tarda cada consulta.
 
-**[Google / Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model/pull/681)** · Añadí una prueba de decisión de compra cuando se desconoce el coste de envío.
+**[Google Agent Mesh](https://github.com/google/agentmesh/pull/1123)** · Un agente con acceso de solo lectura intenta modificar un contacto del CRM con una herramienta oculta. Mi prueba verifica el rechazo en el registro de auditoría y confirma que el contacto sigue intacto. [Prueba independiente en dos equipos](https://github.com/google/agentmesh/issues/1081#issuecomment-7692827236) con un CRM simulado y sin modelo.
 
-**[LangChain OpenWiki](https://github.com/langchain-ai/openwiki/pull/818)** · Integré los modelos de Mistral sin añadir dependencias.
+**[Conformidad con OpenTelemetry](https://github.com/open-telemetry/semantic-conventions-conformance/pull/696)** · Corregí una falsa alerta por falta de tokens cuando la caché devuelve la respuesta completa. Si solo se reutiliza el prompt, el recuento sigue siendo obligatorio.
 
-**[Grafana plugin-tools](https://github.com/grafana/plugin-tools/pull/2830)** · Actualicé la plantilla a Node.js 24 y [documenté la firma de commits](https://github.com/grafana/plugin-tools/pull/2841).
+**[Google · Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model/pull/681)** · ¿Alcanzan 100 dólares para un teclado de 99 con envío incluido? Añadí un caso que exige pedir el costo del envío antes de aprobar la compra.
 
 <details>
 <summary>Otras contribuciones y directorios</summary>
 
+- **[LangChain OpenWiki](https://github.com/langchain-ai/openwiki/pull/818)** · Integré los modelos de Mistral sin añadir dependencias.
+- **[Grafana plugin-tools](https://github.com/grafana/plugin-tools/pull/2830)** · Actualicé la plantilla a Node.js 24 y [documenté la firma de commits](https://github.com/grafana/plugin-tools/pull/2841).
 - **[OpenTelemetry #504](https://github.com/open-telemetry/semantic-conventions-conformance/pull/504)** · Adapté el servidor de pruebas para simular una respuesta aún en proceso.
-- **[OpenTelemetry #864](https://github.com/open-telemetry/semantic-conventions-genai/pull/864)** · Mostré cómo contar una sola inferencia aunque se consulte varias veces. El [ejemplo de referencia](https://github.com/open-telemetry/semantic-conventions-genai/pull/900) mide por separado la duración de la inferencia y la de cada consulta.
-- **[OpenTelemetry #696](https://github.com/open-telemetry/semantic-conventions-conformance/pull/696)** · Corregí una comprobación que exigía un recuento de tokens incluso cuando la caché devolvía la respuesta completa.
 - **[LibreChat #15046](https://github.com/LibreChat-AI/LibreChat/pull/15046)** · Unifiqué las instrucciones de los agentes entre entornos de desarrollo.
 - **[AgentShield #123](https://github.com/affaan-m/agentshield/pull/123)** · Corregí la detección de archivos `.mcp.json` en la raíz de los proyectos.
 - **[Claude SEO #285](https://github.com/AgriciDaniel/claude-seo/pull/285)** · El mantenedor [incorporó la corrección de JSON-LD en la v2.3.0](https://github.com/AgriciDaniel/claude-seo/pull/285#issuecomment-5623681972) conservando la autoría.
@@ -39,7 +39,7 @@
 
 **[Asistente documental en Azure](case-studies/asistente-documental.es.md)** · Permisos de SharePoint y métricas de uso en Grafana desde el primer día.
 
-**[Google Agent Mesh × Hermes](https://github.com/google/agentmesh/issues/1081#issuecomment-7692827236)** · Probé un CRM simulado en dos equipos. La malla permitió la lectura y denegó la escritura. El [ejemplo local](https://github.com/google/agentmesh/pull/1123) comprueba que el contacto no cambió tras el rechazo.
+**[Plugin para DeepSeek Harness](https://github.com/alebgl77/dsh-plugin-otel-genai)** · Mi plugin exporta por OTLP el consumo de tokens y la duración de cada paso por modelo y proveedor. Las métricas excluyen prompts, respuestas y argumentos de las herramientas. [Directorio comunitario de plugins](https://github.com/dshworks/awesome-dsh-plugins/blob/c04680aaaa2eb47dbeb9e035e5d9b230d8b02ecc/lists/usage-cost.md#L2171).
 
 **[Anthropic Skills](https://github.com/anthropics/skills/discussions/2376)** · Probé 64 solicitudes en dos configuraciones. [Algunas trazas se cortaron antes de tiempo](https://github.com/anthropics/skills/discussions/2376#discussioncomment-20748186), por lo que los registros no permiten saber cuál funciona mejor.
 
@@ -101,4 +101,4 @@ En el [estudio de VerifyLoop](https://github.com/alebgl77/VerifyLoop/tree/main/s
 
 París, Francia · Español, francés e inglés · **[Contacto](https://beguel.com/)** · [LinkedIn](https://www.linkedin.com/in/beguel/) · [Malt](https://www.malt.fr/profile/alexandrebeguel)
 
-<sub>Revisado el 27 de diciembre de 2026.</sub>
+<sub>Revisado el 28 de diciembre de 2026.</sub>
