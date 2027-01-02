@@ -11,6 +11,12 @@
 
 **20 ans d’expérience en informatique et en data.** J’accompagne les DSI et leurs équipes dans la mise en production d’agents IA. Je les aide à suivre les accès, les actions et les coûts de chaque agent.
 
+## [BenchFlip](https://github.com/alebgl77/benchflip) · Neuf tâches contestées peuvent-elles changer le vainqueur ?
+
+J’ai testé toutes les combinaisons de retrait de neuf tâches signalées dans SWE-bench Verified. Sur les 11 systèmes comparés en février 2026, le premier garde cinq tâches d’avance dans les 512 cas. Deux égalités peuvent être départagées.
+
+[Essayer sur six tâches](https://alebgl77.github.io/benchflip/) · [Vérifier les résultats et le code](https://github.com/alebgl77/benchflip/tree/main/research/recounts) · [Lire la note de recherche](https://github.com/alebgl77/benchflip/blob/main/research/benchflip.pdf)
+
 ## Contributions intégrées
 
 **[OpenTelemetry GenAI](https://github.com/open-telemetry/semantic-conventions-genai/pull/516)** · J’ai [implémenté la convention en Python](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298). Chaque lecture reprend les compteurs de tokens disponibles dans sa trace, sans les ajouter aux métriques. L’[exemple de référence](https://github.com/open-telemetry/semantic-conventions-genai/pull/864) distingue [la durée de l’inférence](https://github.com/open-telemetry/semantic-conventions-genai/pull/900) de celle des lectures.

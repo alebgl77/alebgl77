@@ -11,6 +11,12 @@
 
 **20 años de experiencia en tecnología y datos.** Ayudo a los responsables de TI y a sus equipos a poner agentes de IA en producción y a controlar a qué datos acceden, qué cambian y cuánto cuestan.
 
+## [BenchFlip](https://github.com/alebgl77/benchflip) · ¿Pueden nueve tareas en disputa cambiar al ganador?
+
+Probé todas las combinaciones posibles al excluir nueve tareas señaladas en SWE-bench Verified. Entre los 11 sistemas comparados en febrero de 2026, el líder conserva una ventaja de cinco tareas en los 512 casos. Solo se pueden romper dos empates.
+
+[Probar con seis tareas](https://alebgl77.github.io/benchflip/) · [Revisar los resultados y el código](https://github.com/alebgl77/benchflip/tree/main/research/recounts) · [Leer la nota de investigación](https://github.com/alebgl77/benchflip/blob/main/research/benchflip.pdf)
+
 ## Contribuciones integradas
 
 **[OpenTelemetry GenAI](https://github.com/open-telemetry/semantic-conventions-genai/pull/516)** · [Implementé la convención en Python](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298). Cada consulta registra los conteos de tokens disponibles en su traza sin sumarlos a las métricas. El [ejemplo de consultas periódicas](https://github.com/open-telemetry/semantic-conventions-genai/pull/864) separa [la duración de la inferencia](https://github.com/open-telemetry/semantic-conventions-genai/pull/900) del tiempo que tarda cada consulta.

@@ -11,6 +11,12 @@
 
 **20 years in IT and data.** I help CTOs and engineering teams put AI agents into production and track what they access, what they change and what they cost.
 
+## [BenchFlip](https://github.com/alebgl77/benchflip) · Can nine disputed tasks change the winner?
+
+I checked every subset of nine tasks flagged in SWE-bench Verified. In the February 2026 comparison of 11 systems, the leader kept a five-task margin in all 512 cases. Two ties could break.
+
+[Try six tasks in your browser](https://alebgl77.github.io/benchflip/) · [Check the results and code](https://github.com/alebgl77/benchflip/tree/main/research/recounts) · [Read the research note](https://github.com/alebgl77/benchflip/blob/main/research/benchflip.pdf)
+
 ## Merged contributions
 
 **[OpenTelemetry GenAI](https://github.com/open-telemetry/semantic-conventions-genai/pull/516)** · I [implemented the convention in Python](https://github.com/open-telemetry/opentelemetry-python-genai/pull/1298). Each fetch records available token counts on its span without adding them to the metrics. The [polling example](https://github.com/open-telemetry/semantic-conventions-genai/pull/864) measures [inference time](https://github.com/open-telemetry/semantic-conventions-genai/pull/900) separately from each read.
